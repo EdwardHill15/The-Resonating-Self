@@ -1,0 +1,28 @@
+---
+title: "Van accessresonantie naar de stroom van percepts"
+description: >
+  Hoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve
+  3D-film The Flight of the Raven. Artikel in het Engels.
+date: 2026-12-27
+categories: [RTC, filosofie]
+image: ../../assets/flight-of-the-raven.jpg
+image-alt: "Een raaf vliegt door een wijde ruimte bij dageraad. Beeld uit de film."
+toc: false
+code-tools: false
+---
+
+[![](../../assets/flight-of-the-raven.jpg){fig-alt="Een raaf vliegt door een wijde ruimte bij dageraad. Beeld uit de film."}](/flow-of-percepts/index.html){target="_self"}
+
+Waarom gaan processen in het brein gepaard met ervaring? Dit artikel laat zien
+wat die vraag vooronderstelt, en beschrijft daarna stap voor stap hoe een ervaring
+volgens de Resonance Theory of Consciousness tot stand komt: van een veld dat
+niemand ervaart, via accessresonantie en een drempel, naar een percept. Een percept
+is geen stilstaand beeld. Het is een dynamische eenheid, en de opeenvolging van
+percepts is de vlucht die je ziet.
+
+De film *The Flight of the Raven* staat in het artikel zelf en loopt mee met de
+stappen. Je kunt hem stilzetten en draaien. Ook kun je een stap uit de simulatie
+weghalen en zien wat er van de stroom overblijft. De simulatie bevat geen
+hersendata; zij maakt het model zichtbaar en bewijst het niet.
+
+[Lees het artikel en bekijk de film](/flow-of-percepts/index.html){.btn .btn-primary target="_self"}

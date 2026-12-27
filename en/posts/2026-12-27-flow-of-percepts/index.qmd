@@ -1,0 +1,28 @@
+---
+title: "From Access Resonance to the Flow of Percepts"
+description: >
+  How a conscious experience comes about in eight steps, with the interactive
+  3D film The Flight of the Raven.
+date: 2026-12-27
+categories: [RTC, philosophy]
+image: ../../../assets/flight-of-the-raven.jpg
+image-alt: "A raven flies through a wide space at dawn. Still from the film."
+toc: false
+code-tools: false
+---
+
+[![](../../../assets/flight-of-the-raven.jpg){fig-alt="A raven flies through a wide space at dawn. Still from the film."}](/flow-of-percepts/index.html){target="_self"}
+
+Why are processes in the brain accompanied by experience? This article shows what
+the question presupposes, and then describes step by step how an experience comes
+about according to the Resonance Theory of Consciousness: from a field that nobody
+experiences, by way of access resonance and a threshold, to a percept. A percept is
+not a still image. It is a dynamic unit, and the succession of percepts is the
+flight that you see.
+
+The film *The Flight of the Raven* is part of the article and follows the steps. You
+can pause it and turn it. You can also remove a step from the simulation and see
+what is left of the flow. The simulation contains no brain data; it makes the model
+visible and does not prove it.
+
+[Read the article and watch the film](/flow-of-percepts/index.html){.btn .btn-primary target="_self"}

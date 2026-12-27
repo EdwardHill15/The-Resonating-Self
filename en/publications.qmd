@@ -13,6 +13,7 @@ The manual and the suite work offline without installation.
 
 | Format | Title | Contents | |
 |---|---|---|---|
+| Web article | From Access Resonance to the Flow of Percepts | How a conscious experience comes about in eight steps, with the interactive film The Flight of the Raven. | [Read](/flow-of-percepts/index.html){target="_self"} |
 | PDF · 32 pp. | Calculus Companion Manual | Derivations, worked examples and the R appendices for the RTC modules. | [Download](../downloads/Calculus_Companion_Manual_RTC_EN.pdf) |
 | HTML | RTC Companion (complete) | The entire suite in one file: manual, calculator, R environment. | [Download](../downloads/rtc-companion-compleet.html) |
 | TXT | Manual — source text | The plain text of the manual. | [Download](../downloads/manual.txt) |
