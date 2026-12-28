@@ -1,0 +1,30 @@
+---
+title: "From the Flow of Percepts to the Resonating Self"
+description: >
+  How a past can answer without being kept anywhere, with the interactive 3D film
+  The Raven Remembered.
+date: 2026-12-28
+categories: [RTC, philosophy]
+image: ../../../assets/raven-remembered.jpg
+image-alt: "A raven flies in memory through an inner space. Still from the film."
+toc: false
+code-tools: false
+---
+
+[![](../../../assets/raven-remembered.jpg){fig-alt="A raven flies in memory through an inner space. Still from the film."}](/raven-remembered/index.html){target="_self"}
+
+If an experience is a percept that forms and lets go again, how can a person have a
+past? This article goes on where
+[the previous one](/flow-of-percepts/index.html){target="_self"} ended. A percept
+leaves no picture of itself, but a readiness to resonate again. To remember is then to
+form a new percept from this inner resonance.
+
+A word holds no memory either. It is a vehicle: the same word evokes one thing in one
+person and another in the next, depending on what it was once heard with. The whole of
+these readinesses, renewed whenever it is used, is the resonating self.
+
+The film *The Raven Remembered* is part of the article and follows the text. You can
+pause it and turn it. The simulation contains no human data; it shows that the
+hypotheses fit together and does not prove them.
+
+[Read the article and watch the film](/raven-remembered/index.html){.btn .btn-primary target="_self"}

@@ -1,0 +1,31 @@
+---
+title: "Van de stroom van percepts naar het resonerende zelf"
+description: >
+  Hoe een verleden kan antwoorden zonder dat het ergens bewaard ligt, met de
+  interactieve 3D-film The Raven Remembered. Artikel in het Engels.
+date: 2026-12-28
+categories: [RTC, filosofie]
+image: ../../assets/raven-remembered.jpg
+image-alt: "Een raaf vliegt in herinnering door een innerlijke ruimte. Beeld uit de film."
+toc: false
+code-tools: false
+---
+
+[![](../../assets/raven-remembered.jpg){fig-alt="Een raaf vliegt in herinnering door een innerlijke ruimte. Beeld uit de film."}](/raven-remembered/index.html){target="_self"}
+
+Als een ervaring een percept is dat zich vormt en weer loslaat, hoe kan iemand dan
+een verleden hebben? Dit artikel gaat verder waar
+[het vorige](/flow-of-percepts/index.html){target="_self"} ophield. Een percept laat
+geen beeld van zichzelf achter, maar een gereedheid om opnieuw te resoneren.
+Herinneren is dan het vormen van een nieuw percept uit die innerlijke resonantie.
+
+Een woord bewaart evenmin een herinnering. Het is een vehikel: hetzelfde woord roept
+bij de een iets anders op dan bij de ander, naargelang waarmee het ooit gehoord is.
+Het geheel van zulke gereedheden, dat zich vernieuwt telkens als het gebruikt wordt,
+is het resonerende zelf.
+
+De film *The Raven Remembered* staat in het artikel zelf en loopt mee met de tekst.
+Je kunt hem stilzetten en draaien. De simulatie bevat geen gegevens van mensen; zij
+laat zien dat de hypothesen samengaan en bewijst ze niet.
+
+[Lees het artikel en bekijk de film](/raven-remembered/index.html){.btn .btn-primary target="_self"}

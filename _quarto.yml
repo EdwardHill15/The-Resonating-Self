@@ -5,6 +5,7 @@ project:
     - "app/**"          # the Companion Suite, copied in as-is
     - "downloads/**"
     - "flow-of-percepts/**"   # webartikel met de film The Flight of the Raven
+    - "raven-remembered/**"   # webartikel met de film The Raven Remembered
     - "assets/**"       # ook bestanden die alleen vanuit brand.css (url()) worden aangeroepen
     - "brand.css"
     - "brand.js"
