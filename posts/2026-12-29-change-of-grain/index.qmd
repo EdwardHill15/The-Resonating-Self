@@ -1,0 +1,27 @@
+---
+title: "Een andere korrel, geen verlies van wereld"
+description: >
+  Is vertraagde tijd een hallucinatie? Over tijdsdistortie en de dikte van percepts. Artikel in het Engels.
+date: 2026-12-29
+categories: [RTC, filosofie]
+image: ../../assets/change-of-grain.jpg
+image-alt: "Dezelfde vogel in drie toestanden: gewone percepts, dunnere percepts, en percepts zonder band met het veld."
+toc: false
+code-tools: false
+---
+
+[![](../../assets/change-of-grain.jpg){fig-alt="Dezelfde vogel in drie toestanden: gewone percepts, dunnere percepts, en percepts zonder band met het veld."}](/change-of-grain/index.html){target="_self"}
+
+Onder invloed van LSD kan een beweging trager lijken te gaan. Dat wordt vaak in één adem
+genoemd met hallucineren. Dit artikel houdt de twee uit elkaar. Als percepts dunner worden,
+wordt de korrel van de ervaring fijner en lijkt de beweging trager, maar de band met de
+wereld blijft. Bij een hallucinatie valt juist die band weg.
+
+Het artikel bouwt voort op [de relativiteit van duur](/two-observers/index.html){target="_self"}. Het bespreekt ook
+bevindingen die de hypothese tegenspreken, en waaraan zij getoetst kan worden.
+
+Bovenaan staat een animatie van dezelfde vogel in drie toestanden. De simulatie bevat geen
+gegevens van mensen. Het artikel is geen medisch advies en geen aanbeveling om middelen te
+gebruiken.
+
+[Lees het artikel](/change-of-grain/index.html){.btn .btn-primary target="_self"}

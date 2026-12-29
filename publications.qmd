@@ -12,6 +12,8 @@ De handleiding en de suite werken offline zonder installatie.
 
 | Formaat | Titel | Inhoud | |
 |---|---|---|---|
+| Webartikel | A Change of Grain, Not a Loss of World | Vertraagde tijd als verandering van korrel, onderscheiden van hallucinatie. Engels. | [Lezen](/change-of-grain/index.html){target="_self"} |
+| Webartikel | From the Thickness of Percepts to the Relativity of Duration | Twee waarnemers, één raaf en de Lorentztransformatie, met de interactieve film One Raven, Two Observers. Engels. | [Lezen](/two-observers/index.html){target="_self"} |
 | Webartikel | From the Flow of Percepts to the Resonating Self | Hoe een verleden kan antwoorden zonder dat het ergens bewaard ligt: geheugen, woord en droom, met de interactieve film The Raven Remembered. Engels. | [Lezen](/raven-remembered/index.html){target="_self"} |
 | Webartikel | From Access Resonance to the Flow of Percepts | Hoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve film The Flight of the Raven. Engels. | [Lezen](/flow-of-percepts/index.html){target="_self"} |
 | PDF · 32 p. | Calculus Companion Manual | Afleidingen, voorbeelden en de R-bijlagen bij de RTC-modules. | [Downloaden](downloads/Calculus_Companion_Manual_RTC_EN.pdf) |

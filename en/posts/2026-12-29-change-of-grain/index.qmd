@@ -1,0 +1,26 @@
+---
+title: "A Change of Grain, Not a Loss of World"
+description: >
+  Is slowed time a hallucination? On time distortion and the thickness of percepts.
+date: 2026-12-29
+categories: [RTC, philosophy]
+image: ../../../assets/change-of-grain.jpg
+image-alt: "The same bird in three states: ordinary percepts, thinner percepts, and percepts without a tie to the field."
+toc: false
+code-tools: false
+---
+
+[![](../../../assets/change-of-grain.jpg){fig-alt="The same bird in three states: ordinary percepts, thinner percepts, and percepts without a tie to the field."}](/change-of-grain/index.html){target="_self"}
+
+Under LSD a movement can seem to slow down. This is often mentioned in one breath with
+hallucination. The article keeps the two apart. When percepts become thinner, the grain of
+experience becomes finer and the movement seems slower, but the relation to the world is
+kept. In a hallucination it is this relation that is lost.
+
+The article builds on [the relativity of duration](/two-observers/index.html){target="_self"}. It also discusses
+findings that speak against the hypothesis, and how it could be tested.
+
+At the top there is an animation of the same bird in three states. The simulation contains no
+human data. The article is not medical advice or a recommendation to use any substance.
+
+[Read the article](/change-of-grain/index.html){.btn .btn-primary target="_self"}

@@ -13,6 +13,8 @@ The manual and the suite work offline without installation.
 
 | Format | Title | Contents | |
 |---|---|---|---|
+| Web article | A Change of Grain, Not a Loss of World | Slowed time as a change of grain, distinguished from hallucination. | [Read](/change-of-grain/index.html){target="_self"} |
+| Web article | From the Thickness of Percepts to the Relativity of Duration | Two observers, one raven, and the Lorentz transformation, with the interactive film One Raven, Two Observers. | [Read](/two-observers/index.html){target="_self"} |
 | Web article | From the Flow of Percepts to the Resonating Self | How a past can answer without being kept anywhere: memory, word, and dream, with the interactive film The Raven Remembered. | [Read](/raven-remembered/index.html){target="_self"} |
 | Web article | From Access Resonance to the Flow of Percepts | How a conscious experience comes about in eight steps, with the interactive film The Flight of the Raven. | [Read](/flow-of-percepts/index.html){target="_self"} |
 | PDF · 32 pp. | Calculus Companion Manual | Derivations, worked examples and the R appendices for the RTC modules. | [Download](../downloads/Calculus_Companion_Manual_RTC_EN.pdf) |

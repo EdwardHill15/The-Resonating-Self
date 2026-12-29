@@ -1,0 +1,26 @@
+---
+title: "Van de dikte van percepts naar de relativiteit van duur"
+description: >
+  Twee waarnemers zien dezelfde raaf en beleven een verschillende duur, met de interactieve 3D-film One Raven, Two Observers. Artikel in het Engels.
+date: 2026-12-29
+categories: [RTC, filosofie]
+image: ../../assets/two-observers.jpg
+image-alt: "Twee waarnemers kijken naar dezelfde raaf. Beeld uit de film."
+toc: false
+code-tools: false
+---
+
+[![](../../assets/two-observers.jpg){fig-alt="Twee waarnemers kijken naar dezelfde raaf. Beeld uit de film."}](/two-observers/index.html){target="_self"}
+
+Twee mensen zien dezelfde raaf langs de hemel vliegen. De klok geeft voor beiden twintig
+seconden aan. Maar als de percepts van de een dunner zijn dan die van de ander, passen er
+meer percepts in dezelfde vlucht en duurt die voor hem langer. Wie van de twee heeft gelijk?
+
+Het artikel gaat verder waar [het vorige](/raven-remembered/index.html){target="_self"} ophield. Het zet percepts op
+de plaats van de tijd in de Lorentztransformatie en vraagt wat er dan overblijft van het
+verschil tussen waarnemers. Een tegenhanger van de tweelingparadox ontstaat daarbij niet.
+
+De film *One Raven, Two Observers* staat in het artikel zelf. De simulatie bevat geen
+gegevens van mensen; zij laat zien dat de hypothesen samengaan en bewijst ze niet.
+
+[Lees het artikel en bekijk de film](/two-observers/index.html){.btn .btn-primary target="_self"}

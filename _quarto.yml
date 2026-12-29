@@ -6,6 +6,8 @@ project:
     - "downloads/**"
     - "flow-of-percepts/**"   # webartikel met de film The Flight of the Raven
     - "raven-remembered/**"   # webartikel met de film The Raven Remembered
+    - "two-observers/**"   # webartikel met de film One Raven, Two Observers
+    - "change-of-grain/**"   # webartikel over tijdsdistortie en hallucinatie
     - "assets/**"       # ook bestanden die alleen vanuit brand.css (url()) worden aangeroepen
     - "brand.css"
     - "brand.js"

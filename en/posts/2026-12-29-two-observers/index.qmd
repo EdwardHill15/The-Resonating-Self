@@ -1,0 +1,26 @@
+---
+title: "From the Thickness of Percepts to the Relativity of Duration"
+description: >
+  Two observers see the same raven and live through a different duration, with the interactive 3D film One Raven, Two Observers.
+date: 2026-12-29
+categories: [RTC, philosophy]
+image: ../../../assets/two-observers.jpg
+image-alt: "Two observers watch the same raven. Still from the film."
+toc: false
+code-tools: false
+---
+
+[![](../../../assets/two-observers.jpg){fig-alt="Two observers watch the same raven. Still from the film."}](/two-observers/index.html){target="_self"}
+
+Two people see the same raven cross the sky. For both of them the clock measures twenty
+seconds. But if the percepts of one are thinner than those of the other, more percepts fit
+into the same flight, and for him it lasts longer. Which of the two is right?
+
+The article goes on where [the previous one](/raven-remembered/index.html){target="_self"} ended. It puts percepts in
+the place of time in the Lorentz transformation and asks what is then left of the difference
+between observers. No counterpart of the twin paradox arises.
+
+The film *One Raven, Two Observers* is part of the article. The simulation contains no human
+data; it shows that the hypotheses fit together and does not prove them.
+
+[Read the article and watch the film](/two-observers/index.html){.btn .btn-primary target="_self"}

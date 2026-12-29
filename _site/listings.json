@@ -2,6 +2,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/2026-12-29-change-of-grain/index.html",
+      "/posts/2026-12-29-two-observers/index.html",
       "/posts/2026-12-28-raven-remembered/index.html",
       "/posts/2026-12-27-flow-of-percepts/index.html",
       "/posts/2026-07-14-mind-energy/index.html",
@@ -11,9 +13,11 @@
   {
     "listing": "/en/index.html",
     "items": [
+      "/en/posts/2026-09-02-new-post/index.html",
+      "/en/posts/2026-12-29-change-of-grain/index.html",
+      "/en/posts/2026-12-29-two-observers/index.html",
       "/en/posts/2026-12-28-raven-remembered/index.html",
       "/en/posts/2026-12-27-flow-of-percepts/index.html",
-      "/en/posts/2026-09-02-new-post/index.html",
       "/en/posts/2026-07-14-mind-energy/index.html",
       "/en/posts/2026-01-19-quarto-workflow/index.html"
     ]
@@ -21,6 +25,8 @@
   {
     "listing": "/en/research.html",
     "items": [
+      "/en/posts/2026-12-29-change-of-grain/index.html",
+      "/en/posts/2026-12-29-two-observers/index.html",
       "/en/posts/2026-12-28-raven-remembered/index.html",
       "/en/posts/2026-12-27-flow-of-percepts/index.html",
       "/en/posts/2026-07-14-mind-energy/index.html"
@@ -29,6 +35,8 @@
   {
     "listing": "/blog.html",
     "items": [
+      "/posts/2026-12-29-change-of-grain/index.html",
+      "/posts/2026-12-29-two-observers/index.html",
       "/posts/2026-12-28-raven-remembered/index.html",
       "/posts/2026-12-27-flow-of-percepts/index.html",
       "/posts/2026-07-14-mind-energy/index.html",
@@ -38,6 +46,8 @@
   {
     "listing": "/research.html",
     "items": [
+      "/posts/2026-12-29-change-of-grain/index.html",
+      "/posts/2026-12-29-two-observers/index.html",
       "/posts/2026-12-28-raven-remembered/index.html",
       "/posts/2026-12-27-flow-of-percepts/index.html",
       "/posts/2026-07-14-mind-energy/index.html"
@@ -46,9 +56,11 @@
   {
     "listing": "/en/blog.html",
     "items": [
+      "/en/posts/2026-09-02-new-post/index.html",
+      "/en/posts/2026-12-29-change-of-grain/index.html",
+      "/en/posts/2026-12-29-two-observers/index.html",
       "/en/posts/2026-12-28-raven-remembered/index.html",
       "/en/posts/2026-12-27-flow-of-percepts/index.html",
-      "/en/posts/2026-09-02-new-post/index.html",
       "/en/posts/2026-07-14-mind-energy/index.html",
       "/en/posts/2026-01-19-quarto-workflow/index.html"
     ]

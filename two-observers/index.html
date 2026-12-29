@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From the Thickness of Percepts to the Relativity of Duration</title>
+<meta name="description" content="How the durations that two people live stand to one another: percepts in the Lorentz transformation, with the interactive film One Raven, Two Observers. By Edward F. Hillenaar.">
+<meta name="author" content="Edward F. Hillenaar">
+<link rel="canonical" href="https://the-resonating-self.netlify.app/two-observers/">
+<meta property="og:type" content="article"><meta property="og:title" content="From the Thickness of Percepts to the Relativity of Duration"><meta property="og:image" content="https://the-resonating-self.netlify.app/two-observers/img/figure1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script>(()=>{let m;try{m=localStorage.getItem('raven-mode')||{alternate:'dark',default:'light'}[localStorage.getItem('quarto-color-scheme')]}catch(e){}if(m)document.documentElement.dataset.mode=m})()</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#070b16);--ink:light-dark(#141b2b,#ebe5d9);--soft:light-dark(#4d5566,#a9adb9);--band:light-dark(#f4dfc8,#101a30);--line:light-dark(#d9d4cc,#29344c);--gold:light-dark(#8a5a0a,#f2b765);--fill:light-dark(#c98a2b,#e0a347);--blue:light-dark(#2f5b93,#8fb9ea);--hi:light-dark(#fbeed9,#1c2740)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light!important}:root[data-mode=dark]{color-scheme:dark!important}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.62 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--gold);text-underline-offset:3px}a.c{color:inherit;text-decoration-color:var(--fill);text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--fill);outline-offset:3px;border-radius:2px}
+button{font:inherit;color:inherit;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center;padding:0 20px;height:56px}
+nav div{display:flex;gap:20px;overflow-x:auto;flex:1;scrollbar-width:none;font-size:15px}nav div a{flex:none;color:var(--soft);text-decoration:none;padding:12px 0}nav div a:hover,nav div a[aria-current]{color:var(--ink);box-shadow:inset 0 -2px var(--fill)}
+#mode{flex:none;border:1px solid var(--line);background:none;border-radius:99px;height:44px;padding:0 16px;font-size:15px;display:flex;gap:8px;align-items:center}#mode:hover{border-color:var(--fill)}#mode svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+header{background:var(--band);padding:30px 20px 0}header>div{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px 48px;align-items:end;padding-bottom:26px}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.02}header p{margin:0}.sub{font-size:19px;line-height:1.4}.by{font-size:15px;margin-top:10px!important}
+.film{position:relative;max-width:1240px;margin:auto;aspect-ratio:16/8.4;max-height:max(420px,calc(100vh - 240px));width:100%;background:#04070f url(img/figure1.jpg) center/cover}.film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.under{background:var(--band);padding:10px 20px 22px;font-size:15px;line-height:1.5}.under p{max-width:1240px;margin:auto}
+@media(max-width:760px){header>div{grid-template-columns:minmax(0,1fr)}.film{aspect-ratio:auto;height:min(78vh,620px)}header{padding:22px 16px 0}nav{padding:0 14px}}
+</style>
+<nav aria-label="Sections"><div id="toc"><a href="#two-quantities">Two quantities</a><a href="#the-thought-experiment">The experiment</a><a href="#why-neither-of-them-notices">Not noticed</a><a href="#percepts-in-the-lorentz-transformation">Lorentz</a><a href="#if-one-thickness-were-made-absolute">One absolute</a><a href="#no-paradox-and-nothing-to-explain-away">No paradox</a><a href="#is-it-really-slower">Slower?</a><a href="#what-would-count-against-it">Tests</a><a href="#limitations">Limits</a><a href="#conclusion">Conclusion</a><a href="#references">References</a></div><button id="mode" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="ico" d=""/></svg><span></span></button></nav>
+<header><div><div><h1>From the Thickness of Percepts to the Relativity of Duration</h1></div><div><p class="sub">Two observers, one raven, and the Lorentz transformation</p><p class="by">Edward F. Hillenaar, <a href="https://orcid.org/0000-0001-7369-1242">ORCID 0000-0001-7369-1242</a><br>Independent Researcher; PhD Candidate in the Philosophy of Mind<br>December 2026</p></div></div>
+<div class="film" style="display:block;padding:0"><iframe id="film1" title="One Raven, Two Observers, interactive film" src="film.html" allow="fullscreen"></iframe></div></header>
+<div class="under"><p><b>One Raven, Two Observers.</b> Choose a comparison with the buttons above the panels: by the clock, percept by percept, or with one observer as the measure. Drag a panel to turn the view. Simulation; no human data. The earlier films and articles: <a href="/flow-of-percepts/">From Access Resonance to the Flow of Percepts</a> and <a href="/raven-remembered/">From the Flow of Percepts to the Resonating Self</a></p></div>
+<style>
+main{padding:0 20px}main>p,main>h2,main>h3,main>blockquote,main>.eq,main>ol,.abs{max-width:680px;margin-inline:auto}
+main p{margin-block:0 1.05em}h2{font-size:clamp(30px,3.4vw,40px);margin:2.1em auto .55em!important}h3{font-size:26px;margin:1.6em auto .5em!important}
+.abs{padding:44px 0 6px;font-size:18.5px}.abs h2{margin-top:0!important}
+blockquote{margin:1.5em auto;padding:0;font:600 italic 25px/1.3 "Cormorant Garamond",Garamond,serif}
+.eq{display:flex;align-items:center;gap:12px;margin:1.3em auto!important;overflow-x:auto;overflow-y:hidden;padding:4px 0}.eq math{flex:1 0 auto;font-size:1.18em}.step .eq math{font-size:1em}.eq span{flex:none}.eq span{color:var(--soft)}math{font-family:"STIX Two Math","Cambria Math",math}
+figure.wide{max-width:1080px;margin:2.6em auto}figcaption{font-size:16.5px;margin-bottom:14px}figcaption b{margin-right:6px}figure img{display:block;width:100%;height:auto}.note{font-size:14.5px;line-height:1.5;color:var(--soft);margin:12px 0 0!important;font-weight:400;max-width:860px}
+.f1 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.f1 li a{display:block;height:100%;padding:14px 13px 18px;background:var(--hi);color:inherit;text-decoration:none;border-top:4px solid var(--blue)}.f1 li.g a{border-color:var(--fill)}.f1 li a:hover b{text-decoration:underline}.f1 li b{display:block;line-height:1.2;margin-bottom:6px}.f1 li span{font-size:14.5px;line-height:1.35;display:block}
+
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.4}thead{border-block:2px solid var(--ink)}tbody{border-bottom:2px solid var(--ink)}th,td{text-align:left;vertical-align:top;padding:9px 14px 9px 0;font-variant-numeric:tabular-nums}tbody tr+tr{border-top:1px solid var(--line)}td:first-child{font-weight:600}
+@media(max-width:760px){.br{display:none}.f1 ol{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9em}.stack td::before{content:attr(data-l);float:inline-start;width:8.5em;margin-inline-start:-9em;font-weight:400;color:var(--soft)}.stack td:first-child{padding-inline-start:0}.stack td:first-child::before{content:none}}
+.cones{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cones h4{margin:0 0 4px;font-size:15.5px}.cones svg{display:block;width:100%;height:auto}.cones svg .L{font:italic 17px "Source Serif 4",serif;fill:var(--ink)}.cones svg .G{fill:var(--gold)}
+.steps figure.wide{margin:2em 0}.steps table{font-size:14.5px}.f3.four{grid-template-columns:1fr 1fr}.two{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}.two svg{display:block;width:100%;height:250px}.step h2{margin:0 0 .55em!important}.step{scroll-margin-top:70px}.cont{margin-top:-.2em!important}
+@media(max-width:760px){.cones,.f3.four,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<div class="abs"><h2 id="abstract">In short</h2><p>How do the durations that two people live stand to one another? According to the Resonance Theory of Consciousness (RTC) experience consists of percepts, which have a thickness that differs from person to person. This article follows two observers who stand side by side and look at the same raven for 20 seconds. In a simulation, <em>One Raven, Two Observers</em>, two networks of coupled oscillators are drawn along by one field and differ only in how fast they tire and recover. The flight becomes 326 percepts for one and 168 for the other. For the first it has a finer grain and, on a further hypothesis, a slower pace. Neither can notice this, since every yardstick is seen in the same percepts. The percept is then put into the Lorentz transformation in the place of the second. Two independent factors result: γ, from relative motion, and λ, the ratio of the percept rates. For observers at rest the whole transformation is λ (.51 one way, 1.95 the other), and its inverse has the same form with the roles exchanged. Both factors can be found by mutual counting. Making one thickness absolute would turn this relation into an apparent property of the world. No counterpart of the twin paradox arises, because the observers make no rival claims, and no additional hypothesis is needed to remove one. The measured differences between traveling clocks are not disputed. The simulation contains no human data. Five outcomes that would count against the account are stated.</p>
+</div>
+<style>
+.steps{max-width:1240px;margin:1em auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:52px}.stage{position:sticky;top:76px;align-self:start;height:min-content}.fr{position:relative;aspect-ratio:16/11;max-height:70vh;width:100%;background:#04070f url(img/s1.jpg) center/cover}.fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.stage p{font-size:15.5px;margin:10px 0 0}.stage span{color:var(--soft)}
+.step{padding:14px 0 40px}.step h3{font-size:32px;margin:0 0 .5em!important}.step h3 small{display:block;font:600 15px/1.4 "Source Serif 4",serif;color:var(--gold);margin-bottom:3px}.still{display:none;width:100%;height:auto;margin:0 0 16px}
+@media(max-width:980px){.steps{display:block;max-width:680px}.stage{display:none}.still{display:block}.step{padding-bottom:18px}}
+.f3{display:grid;grid-template-columns:1.3fr 1fr 1.1fr;gap:26px}.f3 h4{margin:0 0 6px;font-size:15.5px}.f3 svg,#fx{display:block;width:100%;height:250px}svg text{font:13px "Source Serif 4",serif;fill:var(--soft)}@media(max-width:760px){.f3{grid-template-columns:minmax(0,1fr)}}
+.try{background:var(--hi);padding:18px 18px 12px}.opts{display:flex;flex-wrap:wrap;gap:8px}.opts button{border:1px solid var(--line);background:var(--bg);border-radius:99px;min-height:44px;padding:0 16px;font-size:15.5px}.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}#say{margin:14px 0 6px;min-height:3.2em}#say b{font:700 25px/1.2 "Cormorant Garamond",serif;display:block}
+.five{padding-left:1.4em}.five li{margin-bottom:.8em}
+.refs{max-width:1080px;margin:auto;columns:2 420px;column-gap:44px;list-style:none;padding:0;font-size:15px;line-height:1.45}.refs li{break-inside:avoid;padding:4px 0 6px 1.6em;text-indent:-1.6em;overflow-wrap:anywhere}.refs li:target{background:var(--hi)}
+footer{background:var(--band);margin-top:64px;padding:34px 20px;font-size:15.5px}footer p{max-width:1080px;margin:0 auto .8em}
+</style><style>
+.film{aspect-ratio:16/9.6}.paper img{background:#fff;padding:14px}
+.try{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:start}.sl{display:grid;gap:4px}.sl label{display:flex;justify-content:space-between;font-size:15.5px;margin-top:6px}.sl output{font-weight:600;font-variant-numeric:tabular-nums}.sl input{width:100%;accent-color:var(--fill);height:28px}#sw{margin-top:12px;border:1px solid var(--line);background:var(--bg);border-radius:99px;min-height:44px;padding:0 16px;font-size:15.5px}#sw:hover{border-color:var(--fill)}
+.try table{font-size:15px}#say{margin-top:0;min-height:6.4em}#fx{height:230px}@media(max-width:900px){.try{grid-template-columns:minmax(0,1fr)}}.open{background:light-dark(#fff1a8,#4a4314)}
+</style>
+<p>Two people stand side by side and look up. A raven crosses the sky from left to right. It needs 20 seconds, and in that time it beats its wings 64 times. When it has gone, one of them says, “Beautiful,” and the other agrees. Have they seen the same flight?</p>
+<p>They have if we ask the clock. They have if we ask what flew. Suppose, however, that the experience of the one consists of percepts of about 60 milliseconds and that of the other of percepts of about 120. Then the flight was some 330 percepts for the first and some 170 for the second. In each percept of the second the wings moved about twice as far. The first has lived through more, in finer steps, and if experience is made of percepts, then the raven was slower for her. She cannot say so. For her it flew as ravens fly. Neither can he, and nothing in their conversation will bring it to light.</p>
+<p>This article is about that difference. It belongs to the Resonance Theory of Consciousness (RTC). In the first article of this series I described how a percept forms, is held, and is let go, and I argued that the completed percept is the experience (Hillenaar, 2026b). In the second I asked what percepts leave behind (Hillenaar, 2026c). Both dealt with one person. As soon as there are two, a new question arises: how do the durations that they live stand to one another?</p>
+<p>Physics has a famous answer to a question that sounds the same. In special relativity two observers who move relative to one another assign different times to the same events. The Lorentz transformation leads from the one to the other and back, and neither observer is privileged. When Bergson met Einstein in Paris on 6 April 1922, he tried to show that something is missing in this answer, namely the time that is lived (Bergson, 1922/1999; Canales, 2016). He did not succeed. One reason was his treatment of the twins. A deeper reason was that his <em>duration</em> had no unit. There was nothing in it that could be counted, and so nothing that could be put into the equations.</p>
+<p>RTC has a unit. I shall put it into the equations, step by step, for the two people under the raven. The result has three parts. The transformation from one lived duration to the other exists, it can be calculated, and it can be reversed. For two people who stand side by side the whole of it comes from the thickness of their percepts and nothing from relative motion. And no counterpart of the twin paradox arises, so that nothing needs to be added in order to remove one.</p>
+<p>The parts of the argument differ in standing. That experience comes in percepts of variable thickness is an empirical hypothesis. That a completed percept is an experience is an identity claim, which is presupposed here. The algebra is neither. It holds for any two observers who count anything along their own paths. That a flight of more percepts is lived as <em>slower</em> is a further hypothesis, and I shall treat it as one. The simulation, <em>One Raven, Two Observers</em> (Hillenaar, 2026d), makes all this precise and tests none of it.</p>
+<h2 id="two-quantities">Two Quantities</h2>
+<p>A second is a unit that is the same whatever it contains. That is its virtue. It is derived from something that repeats, once the turning of the earth and now a transition of the cesium atom, and it serves to compare one change with another. A yardstick has to be homogeneous, or it would be useless. The mistake begins when the homogeneity of the yardstick is ascribed to what is measured, as if experiences took place in an evenly flowing medium that consists of seconds. I have called this the <em>homogeneous time fallacy</em>. It is a case of what Whitehead (1925/1967) called misplaced concreteness (p. 51).</p>
+<p>A percept is a unit of another kind. It is filled. It is one completed turn of a process: rhythms of the organism are drawn along by the field, a threshold is passed, a pattern of phase relations forms, is held, and is let go. Its <em>thickness</em>, or psychophysical time quantum, follows from this process. It differs between the senses, between persons, and in one person between states. It can be expressed in milliseconds, but only afterward, as one can lay a ruler against a leaf without having made the leaf.</p>
+<p>A percept is also not a still. This is easily forgotten, because the comparison with a film lies so near. A film is made of stills. Stills are what one obtains by dividing a movement along an empty scale until nothing moves. A percept is a stretch of movement that is completed as one. If the percepts of an observer are thick, then each contains more of the wingbeat, and what happens within one percept is not experienced as one thing after another.</p>
+<p>I shall use <em>time</em> for what is measured in seconds and <em>duration</em> for what is counted in percepts. Let δ be the mean thickness of an observer’s percepts and ρ = 1/δ the number of percepts per second. In a stretch of clock time <em>t</em> the observer lives</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><mi>ρ</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">d</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">
+N(t)=\int_0^t \rho\,\mathrm{d}s
+</annotation></semantics></math><span>(1)</span></div>
+<p>percepts, which is simply ρ<em>t</em> if the rate does not change. The second appears in Equation 1 as a common yardstick by which two counts can be compared. It is not what either count consists of.</p>
+<h2 id="the-thought-experiment">The Thought Experiment</h2>
+<h3 id="one-field-two-observers">One Field, Two Observers</h3>
+<p>The idea is older than the theory. In 1860 the biologist Karl Ernst von Baer imagined people whose lives ran through the same number of impressions in a much shorter or a much longer time, and asked how nature would look to them. James (1890) took the thought over. Suppose that we could note 10,000 events in a second instead of 10. Then “the motions of organic beings would be so slow to our senses as to be inferred, not seen” (p. 639). A being with a thousandth of our sensations would see mushrooms shoot up, and animals would be as invisible to it as bullets are to us.</p>
+<p>What von Baer and James assumed, the simulation derives. There is one field, in which the flight of a raven is enfolded as a set of phases. It lasts 20 s, and the wings beat 3.2 times per second. Two networks are drawn along by this field. Each consists of 84 areas with 80 oscillators, and the equations are those of the first article (Hillenaar, 2026a, 2026b). The coherence <em>q</em> of a network grows when more is gained than is lost, and a pattern that is held exhausts its support:</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">d</mi><mi>a</mi></mrow><mrow><mi mathvariant="normal">d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><msup><mi>q</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><msub><mi>T</mi><mn>1</mn></msub></mfrac><mo>−</mo><mfrac><mi>a</mi><msub><mi>T</mi><mn>2</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">
+\frac{\mathrm{d}a}{\mathrm{d}t}=\frac{q^2(1-a)}{T_1}-\frac{a}{T_2}
+</annotation></semantics></math><span>(2)</span></div>
+<p>where <em>a</em> is the part of the coupling that is exhausted, <em>T</em><sub>1</sub> says how fast it is used up, and <em>T</em><sub>2</sub> how slowly it recovers. The two observers differ in these two constants and in nothing else. Observer A tires and recovers quickly (<em>T</em><sub>1</sub> = 1.5, <em>T</em><sub>2</sub> = 24), and Observer B slowly (5 and 65). No thickness was entered. It was counted afterward. The constants were chosen by hand so that the percepts would be about 60 and 120 ms thick, and one unit of model time was set to 4 ms. The milliseconds are therefore a calibration and not a finding.</p>
+<p>The film was made with the published program in R (Hillenaar, 2026d). For the results reported here the dynamics were reimplemented in C and run with 40 random seeds per condition. In a first control condition both observers had the constants of A. In a second, Observer A had the constants of A for 10 s and those of B for the remaining 10 s, as if she had grown tired. A percept was registered when <em>q</em> had risen above .60 and fallen below .35. No human or animal data were used.</p>
+<p>A generative AI model was used in this work (Claude; Anthropic, 2026). It wrote the code of the simulation and the film and the code for the repeated runs, and it drafted the text of this article from the author’s theoretical writings and from conversations with him, under his direction. The theory, the axioms, and the interpretation are the author’s. The author has checked and revised the text, the code, the sources, and the results and takes full responsibility for them.</p>
+<figure class="wide" id="figure1"><figcaption><b>Figure 1</b> <em>Four Moments From One Raven, Two Observers</em></figcaption><img src="img/figure1.jpg" width="2200" height="969" loading="lazy" alt="Four moments from the film, each with the raven as seen by Observer A above and by Observer B below."><p class="note"><em>Note.</em> A: on the clock both see the raven at the same place; the strokes below each bird are the percepts. B: fifteen times slower; the curves show the coherence of each network. C: percept by percept; after equally many percepts the raven of Observer B is far ahead. D: Observer B’s percepts taken as the unit. The posture of the bird is read from relations of phase; its path is that of the field. Feathers, light, and space are added by the drawing. Interactive film: https://edwardhill15.github.io/raven-two-observers/. From <em>One Raven, Two Observers: From the Thickness of Percepts to the Relativity of Duration</em> [Computer software], by E. F. Hillenaar, 2026. CC BY 4.0.</p></figure>
+<h3 id="what-was-counted">What Was Counted</h3>
+<p>For Observer A the flight became 326 percepts on average, for Observer B 168 (<a class="c" href="#table1">Table 1</a>). The ratio was .51. With the same constants both observers had 326. When A grew tired halfway, she had 163 percepts in the first 10 s and 84 in the second. The posture of the bird could be read from the phases about equally well in both networks (<em>r</em> = .93 and .90 with the posture in the field). B does not see the raven badly. He sees it in larger pieces.</p>
+<figure class="wide tbl" id="table1"><figcaption><b>Table 1</b> <em>One Flight of 20 Seconds, Counted in Percepts</em></figcaption><table class="stack">
+
+<thead>
+<tr class="header">
+<th>Observer</th>
+<th>Percepts</th>
+<th>Per second (ρ)</th>
+<th>Thickness (ms)</th>
+<th>Of which held (ms)</th>
+<th>Wingbeats per percept</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A: thin percepts</td>
+<td>326.3</td>
+<td>16.3</td>
+<td>61.3</td>
+<td>21.7</td>
+<td>0.20</td>
+</tr>
+<tr class="even">
+<td>B: thick percepts</td>
+<td>167.7</td>
+<td>8.4</td>
+<td>119.4</td>
+<td>52.3</td>
+<td>0.38</td>
+</tr>
+<tr class="odd">
+<td>Control: constants of A</td>
+<td>326.3</td>
+<td>16.3</td>
+<td>61.3</td>
+<td>21.7</td>
+<td>0.20</td>
+</tr>
+<tr class="even">
+<td>A, tired after 10 s</td>
+<td>163, then 84</td>
+<td>16.3, then 8.4</td>
+<td>61, then 119</td>
+<td>n/a</td>
+<td>0.20, then 0.38</td>
+</tr>
+</tbody>
+</table><p class="note"><em>Note.</em> Means over 40 runs with different random seeds. The standard deviation of the number of percepts between runs was below 0.5 in every condition. Milliseconds depend on the calibration. n/a = not computed separately. Simulation; no human data.</p></figure>
+<p>What does this mean for the seeing of the bird? One wingbeat lasts 312 ms. For A it is spread over five percepts, for B over two and a half. A lives the rising of the wing, its turning, and its fall as one thing after another. For B much of this falls within one percept. It is not absent, since a percept is a stretch of movement, but it is not articulated into a succession. The <em>grain</em> of the movement is finer for A.</p>
+<p>And the pace? Here the film makes use of a trick. It shows the flight a second time and gives every percept the same length on the screen (Figure 1C). Now B’s raven hurries across, and it has gone when A’s raven is halfway. If what counts for experience is the change that is accomplished from one percept to the next, then this is the difference between them: <em>for the one whose percepts are thin, the same flight is slower</em>. I call this the <em>pace hypothesis</em>. The counting does not prove it. It says what “slower” could mean, if it means anything.</p>
+<figure class="wide paper" id="figure2"><figcaption><b>Figure 2</b> <em>One Flight, Two Counts</em></figcaption><img src="img/figure2.png" width="2100" height="1620" loading="lazy" alt="Coherence of both networks over half a second; percepts against clock time for both observers; the same for an observer who grows tired."><p class="note"><em>Note.</em> A: coherence of the two networks during the same half second. Shaded: every second percept, from release to release. B: percepts against clock time for the run shown in the film. The vertical cut compares the two at the same clock time, the horizontal cut at the same number of percepts. C: Observer A, tired after 10 s (dashed: not tired). Milliseconds depend on the calibration. Simulation; no human data.</p></figure>
+<h3 id="two-cuts-through-one-graph">Two Cuts Through One Graph</h3>
+<p>If percepts are plotted against seconds, each observer is a line from the origin (Figure 2B). A’s line is steeper. It is tempting to take the angle between the lines as the measure of their difference, but an angle depends on how the axes are scaled, and seconds and percepts have no common scale. The difference between the counts will not do either, since it grows as long as they go on looking. What stays the same is the ratio of the slopes:</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mfrac><msub><mi>ρ</mi><mi>B</mi></msub><msub><mi>ρ</mi><mi>A</mi></msub></mfrac><mo>=</mo><mfrac><msub><mi>δ</mi><mi>A</mi></msub><msub><mi>δ</mi><mi>B</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">
+\lambda=\frac{\rho_B}{\rho_A}=\frac{\delta_A}{\delta_B}
+</annotation></semantics></math><span>(3)</span></div>
+<p>which is .51 for our two observers.</p>
+<p>The graph can be cut in two ways. A vertical cut asks how much each has lived when the clock says 10 s. A horizontal cut asks how far the raven has come when each has lived 100 percepts. The first is the cut of someone with a watch. In the second the watch has dropped out, and the lives themselves are laid side by side. Neither cut is made by A or by B. Both need someone who has the two records before him.</p>
+<h2 id="why-neither-of-them-notices">Why Neither of Them Notices</h2>
+<p>Could B not say to A, “It went rather fast”? He could, but the word would not carry what is at issue. He has learned “fast” from ravens, cars, and falling cups that he has seen in his own percepts, and she has learned it in hers. Both call a raven’s flight leisurely and a swift’s fast, and they agree every time. If B looks at his watch in order to check, the second hand is seen in the same percepts as the bird and is as fast as the bird is. Whatever he uses as a yardstick has been scaled along with what he wants to measure.</p>
+<p>The situation resembles the old puzzle whether your red might be my green, but there is a difference. In the case of colors it is hard to say what would have to be found out. Here it is not. The pace that A lives cannot be handed over to B, since he would have to have her percepts, and then they would be his. The <em>number</em> of percepts is another matter. If there are percepts, one can find out how many of them somebody has, and this without asking what they are like: by the least interval at which two flashes are seen as two, or by a measure of the turns themselves. What cannot be communicated is the experience. What can be determined is the relation in which two experiences stand. The transformation in the next section concerns only the second.</p>
+<p>Lee (2017) has discussed observers of this kind and doubts whether there is an inner measure of felt duration by which one stream could be said to run faster than another. On one point RTC agrees. There is no such measure <em>inside</em> either stream. A does not live her percepts as many. “More” and “slower” belong to a comparison, and a comparison needs two terms.</p>
+<h2 id="percepts-in-the-lorentz-transformation">Percepts in the Lorentz Transformation</h2>
+<h3 id="the-equations-of-physics">The Equations of Physics</h3>
+<p>Let B move away from A along a line with the constant velocity <em>v</em> = β<em>c</em>, and let both set their clocks to zero as they part. If A assigns the time <em>t</em> and the place <em>x</em> to an event, then B assigns to it</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mi>′</mi><mo>=</mo><mi>γ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>β</mi><mfrac><mi>x</mi><mi>c</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mfrac><mrow><mi>x</mi><mi>′</mi></mrow><mi>c</mi></mfrac><mo>=</mo><mi>γ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>x</mi><mi>c</mi></mfrac><mo>−</mo><mi>β</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>γ</mi><mo>=</mo><mfrac><mn>1</mn><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>β</mi><mn>2</mn></msup></mrow></msqrt></mfrac></mrow><annotation encoding="application/x-tex">
+t&#39;=\gamma\left(t-\beta\frac{x}{c}\right),\qquad \frac{x&#39;}{c}=\gamma\left(\frac{x}{c}-\beta t\right),\qquad \gamma=\frac{1}{\sqrt{1-\beta^2}}
+</annotation></semantics></math><span>(4)</span></div>
+<p>This is the Lorentz transformation (Einstein, 1905/1952). Bondi (1964/1980) showed that it can be obtained without any clocks at distant places, from nothing but signals that are sent and received. If A sends two signals an interval <em>T</em> apart, B receives them an interval <em>kT</em> apart, and the principle of relativity requires that the factor <em>k</em> be the same in both directions:</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><msqrt><mfrac><mrow><mn>1</mn><mo>+</mo><mi>β</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>β</mi></mrow></mfrac></msqrt><mo>,</mo><mspace width="2.0em"></mspace><mi>γ</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>+</mo><mfrac><mn>1</mn><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+k=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \gamma=\frac12\left(k+\frac1k\right)
+</annotation></semantics></math><span>(5)</span></div>
+<p>This form suits the present purpose, since sending and receiving are things that an observer perceives on the spot.</p>
+<h3 id="the-percept-as-unit">The Percept as Unit</h3>
+<p>Equation 4 is about seconds. An observer lives percepts. We therefore express each observer’s coordinates in the unit that he or she lives:</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>A</mi></msub><mo>=</mo><msub><mi>ρ</mi><mi>A</mi></msub><mspace width="0.167em"></mspace><mi>t</mi><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>X</mi><mi>A</mi></msub><mo>=</mo><msub><mi>ρ</mi><mi>A</mi></msub><mfrac><mi>x</mi><mi>c</mi></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>T</mi><mi>B</mi></msub><mo>=</mo><msub><mi>ρ</mi><mi>B</mi></msub><mspace width="0.167em"></mspace><mi>t</mi><mi>′</mi><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>X</mi><mi>B</mi></msub><mo>=</mo><msub><mi>ρ</mi><mi>B</mi></msub><mfrac><mrow><mi>x</mi><mi>′</mi></mrow><mi>c</mi></mfrac></mrow><annotation encoding="application/x-tex">
+T_A=\rho_A\,t,\quad X_A=\rho_A\frac{x}{c},\qquad T_B=\rho_B\,t&#39;,\quad X_B=\rho_B\frac{x&#39;}{c}
+</annotation></semantics></math><span>(6)</span></div>
+<p><em>T</em><sub>A</sub> is the number of percepts that A lives until the moment that she assigns to the event. <em>X</em><sub>A</sub> says how many percepts she lives while light covers the distance to it. Inserting Equation 6 into Equation 4 gives</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>B</mi></msub><mo>=</mo><mi>λ</mi><mi>γ</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mi>A</mi></msub><mo>−</mo><mi>β</mi><msub><mi>X</mi><mi>A</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>X</mi><mi>B</mi></msub><mo>=</mo><mi>λ</mi><mi>γ</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>A</mi></msub><mo>−</mo><mi>β</mi><msub><mi>T</mi><mi>A</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+T_B=\lambda\gamma\,(T_A-\beta X_A),\qquad X_B=\lambda\gamma\,(X_A-\beta T_A)
+</annotation></semantics></math><span>(7)</span></div>
+<p>This is the Lorentz transformation with the percept in the place of the second. It contains two factors. γ comes from relative motion. λ comes from the thickness of percepts. They have nothing to do with one another, and either can be present without the other.</p>
+<p>For the way back we solve Equation 7 for <em>T</em><sub>A</sub> and <em>X</em><sub>A</sub>:</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>A</mi></msub><mo>=</mo><mfrac><mi>γ</mi><mi>λ</mi></mfrac><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mi>B</mi></msub><mo>+</mo><mi>β</mi><msub><mi>X</mi><mi>B</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>X</mi><mi>A</mi></msub><mo>=</mo><mfrac><mi>γ</mi><mi>λ</mi></mfrac><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>B</mi></msub><mo>+</mo><mi>β</mi><msub><mi>T</mi><mi>B</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+T_A=\frac{\gamma}{\lambda}\,(T_B+\beta X_B),\qquad X_A=\frac{\gamma}{\lambda}\,(X_B+\beta T_B)
+</annotation></semantics></math><span>(8)</span></div>
+<p>It is the same rule with the roles exchanged. The velocity has changed its sign, and λ has become 1/λ, which is what λ is when the observers trade names. That is the sense in which the transformation is <em>reciprocal</em>. Nothing in it marks one of the two as the one who is right. If there is a third observer C, the factors multiply: λ<sub>AC</sub> = λ<sub>AB</sub> · λ<sub>BC</sub>. One can go from A to C directly or by way of B.</p>
+<p>If the thickness changes along the way, as for the tired Observer A, λ is no longer a constant. The general form replaces multiplication by the counting function of Equation 1,</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>B</mi></msub><mo>=</mo><msub><mi>N</mi><mi>B</mi></msub><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>γ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>−</mo><mi>β</mi><mfrac><mi>x</mi><mi>c</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>t</mi><mo>=</mo><msubsup><mi>N</mi><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mi>A</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+T_B=N_B\!\left(\gamma\left(t-\beta\frac{x}{c}\right)\right),\qquad t=N_A^{-1}(T_A)
+</annotation></semantics></math><span>(9)</span></div>
+<p>and its inverse again has the same form with A and B exchanged. The line in Figure 2C has a bend, and one can still go along it in both directions.</p>
+<h3 id="the-two-under-the-raven">The Two Under the Raven</h3>
+<p>Our observers stand still. β is zero, γ is one, and Equations 7 and 8 become very short:</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>B</mi></msub><mo>=</mo><mi>λ</mi><mspace width="0.167em"></mspace><msub><mi>T</mi><mi>A</mi></msub><mo>=</mo><mn>0.51</mn><mspace width="0.167em"></mspace><msub><mi>T</mi><mi>A</mi></msub><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>T</mi><mi>A</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>λ</mi></mfrac><mspace width="0.167em"></mspace><msub><mi>T</mi><mi>B</mi></msub><mo>=</mo><mn>1.95</mn><mspace width="0.167em"></mspace><msub><mi>T</mi><mi>B</mi></msub></mrow><annotation encoding="application/x-tex">
+T_B=\lambda\,T_A=0.51\,T_A,\qquad T_A=\frac1\lambda\,T_B=1.95\,T_B
+</annotation></semantics></math><span>(10)</span></div>
+<p>The whole transformation between them is the ratio of the thicknesses. If A has lived 100 percepts of the flight, B has lived 51. If B has lived 100, A has lived 195. Measured by A, the raven of B goes 1.95 times as fast as her own. Measured by B, the raven of A goes 0.51 times as fast as his. The two statements are not in conflict. They are one statement, read from two sides, and .51 times 1.95 is 1. The film shows both, one after the other (Figure 1D).</p>
+<p>One should resist the wish to ask which pace the raven really had. It covered so many meters in so many seconds, and this can be stated with any precision. It is an answer about time. There is no pace <em>in percepts</em> that belongs to the raven, just as there is no direction in which the raven is “to the left” without someone for whom it is.</p>
+<h3 id="finding-the-factors-by-counting">Finding the Factors by Counting</h3>
+<p>How could the two find out λ? Not by looking, as we have seen. But suppose that each gave a signal at every percept, and the other counted what arrives. Let <em>D</em><sub>AB</sub> be the number of percepts that A has lived, divided by the number of B’s signals that she has received meanwhile, and <em>D</em><sub>BA</sub> the reverse. If they are moving apart, then</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mo>=</mo><mfrac><mi>k</mi><mi>λ</mi></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mrow><mi>B</mi><mi>A</mi></mrow></msub><mo>=</mo><mi>k</mi><mspace width="0.167em"></mspace><mi>λ</mi></mrow><annotation encoding="application/x-tex">
+D_{AB}=\frac{k}{\lambda},\qquad D_{BA}=k\,\lambda
+</annotation></semantics></math><span>(11)</span></div>
+<p>and hence</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><msub><mi>D</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub><mspace width="0.167em"></mspace><msub><mi>D</mi><mrow><mi>B</mi><mi>A</mi></mrow></msub><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>λ</mi><mn>2</mn></msup><mo>=</mo><mfrac><msub><mi>D</mi><mrow><mi>B</mi><mi>A</mi></mrow></msub><msub><mi>D</mi><mrow><mi>A</mi><mi>B</mi></mrow></msub></mfrac></mrow><annotation encoding="application/x-tex">
+k^2=D_{AB}\,D_{BA},\qquad \lambda^2=\frac{D_{BA}}{D_{AB}}
+</annotation></semantics></math><span>(12)</span></div>
+<p>Relative motion enters both counts in the same way. The thickness of percepts enters them in opposite ways. The product isolates the one and the quotient the other. No clock is needed for this, and no third party who sees both.</p>
+<p>I applied this to the percepts of the simulated observers, who had to be imagined as moving apart at a considerable part of the speed of light (<a class="c" href="#table2">Table 2</a>, Figure 3A). The factors that were found by counting agreed with those that had been put in, <em>k</em>, and with those that had come out of the dynamics, λ. At rest the product was 1. What is dilation for the one is compression for the other, to the same degree.</p>
+<figure class="wide tbl" id="table2"><figcaption><b>Table 2</b> <em>The Two Factors, Found by Mutual Counting</em></figcaption><table class="stack">
+<thead>
+<tr class="header">
+<th>β</th>
+<th>γ</th>
+<th><em>k</em></th>
+<th><em>D</em><sub>AB</sub></th>
+<th><em>D</em><sub>BA</sub></th>
+<th><em>k</em> found</th>
+<th>λ found</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0 (side by side)</td>
+<td>1.000</td>
+<td>1.000</td>
+<td>1.947</td>
+<td>0.514</td>
+<td>1.000</td>
+<td>.514</td>
+</tr>
+<tr class="even">
+<td>0.2</td>
+<td>1.021</td>
+<td>1.225</td>
+<td>2.385</td>
+<td>0.629</td>
+<td>1.225</td>
+<td>.514</td>
+</tr>
+<tr class="odd">
+<td>0.6</td>
+<td>1.250</td>
+<td>2.000</td>
+<td>3.893</td>
+<td>1.028</td>
+<td>2.000</td>
+<td>.514</td>
+</tr>
+<tr class="even">
+<td>0.9</td>
+<td>2.294</td>
+<td>4.359</td>
+<td>8.582</td>
+<td>2.233</td>
+<td>4.378</td>
+<td>.510</td>
+</tr>
+<tr class="odd">
+<td><em>Same thickness</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>0</td>
+<td>1.000</td>
+<td>1.000</td>
+<td>1.000</td>
+<td>1.000</td>
+<td>1.000</td>
+<td>1.000</td>
+</tr>
+<tr class="odd">
+<td>0.6</td>
+<td>1.250</td>
+<td>2.000</td>
+<td>2.001</td>
+<td>2.001</td>
+<td>2.001</td>
+<td>1.000</td>
+</tr>
+</tbody>
+</table><p class="note"><em>Note.</em> Means over 40 pairs of runs; each observer counts for 20 s on his or her own clock. The ratio of the percepts themselves was .514. Standard deviations of the factors found were at most .007. Small deviations arise because counts are whole numbers. That Equation 12 holds follows from Equation 11; the table shows that it can be carried out with counts from the simulation.</p></figure>
+<p>One row deserves attention. At β = 0.6, <em>D</em><sub>BA</sub> is close to 1. B receives almost exactly one signal from A for each of his own percepts. If he knew nothing of thickness, he would conclude that A lives as he does and stands still. A, who receives one signal for four of her percepts, would disagree with him. Only both counts together tell the truth about either.</p>
+<figure class="wide" id="try"><figcaption><b>Try it</b> <em>Your Own Two Observers</em> (web edition only)</figcaption><div class="try"><div class="sl"><label for="da">Thickness for A <output id="oa"></output></label><input id="da" type="range" min="20" max="200" step="1" value="61"><label for="db">Thickness for B <output id="ob"></output></label><input id="db" type="range" min="20" max="200" step="1" value="119"><label for="be">Relative velocity β <output id="oe"></output></label><input id="be" type="range" min="0" max="0.95" step="0.01" value="0"><button type="button" id="sw">Exchange A and B</button></div><div class="res"><p id="say" aria-live="polite"></p><table><thead><tr><th></th><th>A counts B</th><th>B counts A</th></tr></thead><tbody id="rt"></tbody></table></div><svg id="fx" role="img" aria-label="Percepts against clock time for both observers"></svg></div><p class="note">Calculated in your browser from Equations 3, 5, 7, 8, 11 and 12. This is algebra and not the simulation. The graph shows the 20 seconds of the flight for observers who stand side by side.</p></figure>
+<h3 id="what-stays-the-same">What Stays the Same</h3>
+<p>Every transformation leaves something unchanged. The Lorentz transformation leaves the interval unchanged, <em>t</em>² − (<em>x</em>/<em>c</em>)². With percepts one finds</p>
+<div class="eq"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>T</mi><mi>B</mi><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>X</mi><mi>B</mi><mn>2</mn></msubsup><mo>=</mo><msup><mi>λ</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>T</mi><mi>A</mi><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>X</mi><mi>A</mi><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+T_B^2-X_B^2=\lambda^2\left(T_A^2-X_A^2\right)
+</annotation></semantics></math><span>(13)</span></div>
+<p>The interval in seconds is common to all observers. The interval in percepts is not. It is stretched by λ². What physics has found to be common is the course of processes, measured by processes. What each person has lived is not common in this sense, and no choice of units makes it so. On the other hand, <em>how many</em> percepts a person has lived between two events of her own life is a number about which everybody can agree, however they move. It is counted along her path and along no other. Relative is the unit, and not the fact.</p>
+<figure class="wide paper" id="figure3"><figcaption><b>Figure 3</b> <em>Two Factors, and Two Ways to Return</em></figcaption><img src="img/figure3.png" width="2100" height="870" loading="lazy" alt="Logarithms of the mutual counts at four velocities; age and percepts of the twins."><p class="note"><em>Note.</em> A: natural logarithms of the two mutual counts at four relative velocities. The diamond, midway between the two, is ln <em>k</em>, the part that both share. The distance from the diamond to each bar is the part due to thickness, equal and opposite. B: the twins, with a journey at β = 0.6 that takes 60 s for the traveler and 75 s at home. Left bars: age in seconds. Right bars: percepts lived. Calculated from the rates in Table 1. Simulation; no human data.</p></figure>
+<h2 id="if-one-thickness-were-made-absolute">If One Thickness Were Made Absolute</h2>
+<p>What mistake could be made with these equations? Suppose someone declares that a percept lasts 20 ms, for everyone and always. Or, more innocently, suppose that A takes her own thickness for granted, as we all do. She finds that B has had 168 percepts where she had 326. Since percepts are, as she believes, alike everywhere, the difference must lie elsewhere. Less must have gone on where B was. The raven, or time itself, went faster for him.</p>
+<p>She can even calculate how much. If she reads her count as an effect of motion, she gets <em>k</em> = 1/λ = 1.95, which corresponds to β = .58 and γ = 1.23. B, who takes <em>his</em> thickness for granted, gets <em>k</em> = .51. For A, B is moving away at 58% of the speed of light. For B, A is approaching at the same speed. They are standing side by side.</p>
+<p>The absurdity is useful, because it shows how a wrong absolute betrays itself. Relative motion yields the same <em>k</em> for both. A difference in thickness yields reciprocal values. If two observers find reciprocal values and insist on reading them as a fact about the world between them, they contradict each other, and the contradiction disappears as soon as the unit is given back to the one who lives it. To make one thickness absolute is to turn a relation between two observers into a property of something else. This is the general form of reification (Whitehead’s misplaced concreteness), and in this case its object is duration.</p>
+<p>It is natural to ask whether Einstein did something of this kind when he made the speed of light the same for all. The comparison has to be drawn with care. What corresponds to an absolute percept in physics is an absolute second, one that beats for everyone in the same way. That was Newton’s assumption, and it is the one that Einstein gave up. Because <em>c</em> is the same for all, the times are not. In this respect special relativity is an ally.</p>
+<p>There is nevertheless a presupposition that it shares with Newton. A velocity is a change of place per second. A postulate about a velocity takes for granted that change is to be expressed as a function of clock time, before anything is said about light. And with <em>c</em> as a constant factor, <em>ct</em> is a length, and time can be drawn as a fourth axis beside the three of space. As a method this is beyond reproach. Even in the mathematics time does not become a further dimension of space, for it enters the interval with the opposite sign, and the difference between earlier and later depends on this. The step that goes too far is taken when the diagram is read as what there is, so that becoming is replaced by a line on which everything is already laid out. Bergson called such a time spatialized. His objection does not touch the Lorentz transformation. It touches the belief that a transformation of clock times is a transformation of what is lived.</p>
+<h2 id="no-paradox-and-nothing-to-explain-away">No Paradox, and Nothing to Explain Away</h2>
+<p>One of two twins travels to a star and returns. According to the theory he is younger than his brother who stayed at home. Why is this called a paradox? Because each, as long as they move uniformly, may say of the other that the <em>other’s</em> clock is slow. Both statements are correct within the theory. But when the twins stand side by side again, they cannot both be the younger one. If the reciprocal statement is taken as a statement about how much time has gone by for each, the reunion refutes one of them.</p>
+<p>Einstein (1905/1952) had drawn the consequence for clocks and called it “peculiar” (p. 49). Langevin (1911) gave it its human form. When critics pressed the point, Einstein (1918/2002) answered with a dialogue in which the turning of the traveler is described from the traveler’s own point of view with the help of a gravitational field that is present while he turns. To many readers this has looked like an assumption brought in for the occasion. It is also more than is needed. The difference between the clocks follows from the Lorentz transformation alone, once it is noticed that one of the twins changes his state of motion and the other does not (Darwin, 1957; Derbes, 2023; Dolby &amp; Gull, 2001). Special relativity is not contradictory, and the prediction has been confirmed, with muons in a storage ring (Bailey et al., 1977) and with atomic clocks in aircraft (Hafele &amp; Keating, 1972). But its reciprocity has a limit. It holds between observers in uniform motion, and at the reunion it no longer holds. The paradox is resolved by drawing this limit.</p>
+<p><em>In RTC the paradox does not arise.</em> There are three reasons.</p>
+<p>First, the two observers never make rival claims. In special relativity each says, “The other is the slow one.” With percepts, A says, “I had more,” and B says, “She had more.” They name the same person. The relation between them is reciprocal because the factor for the way back is the inverse of the factor for the way out, and not because both say the same of one another. Nothing is asserted on the way that a reunion could refute.</p>
+<p>Second, there is no privileged state of motion. A person’s percepts are counted along her own path, whether she stands, travels uniformly, turns, or falls. Equation 9 holds for all of these. No limit has to be drawn, and therefore no account has to be given of what happens at the limit.</p>
+<p>Third, nothing is said about time itself. That A has lived 326 percepts and B 168 is not a finding about a medium that has flowed differently for them. If someone had said that it was, he would have to explain how two media can end in the same moment under the same sky. Since nobody has said so, there is nothing to explain. RTC needs no additional hypothesis here, not because it has a better one but because it has not made the statement that would call for one.</p>
+<p>This advantage should be described for what it is. The twins of physics and the two under the raven are two different cases, and RTC does not show that the traveler comes home as old as his brother. Clocks and muons have no percepts, and their readings differ. Both quantities can be applied to the same journey (<a class="c" href="#table3">Table 3</a>). At β = 0.6 the traveler ages 60 s while his brother ages 75. If their percepts are equally thick, the traveler has also lived fewer of them, in the same proportion. If the traveler is Observer A and the one at home is Observer B, then the traveler has aged 15 s less <em>and lived 350 percepts more</em>. Which of them has been away longer? By the clock it is the one who stayed. By what was lived it is the one who went. There is no contradiction, because there is no single “longer”.</p>
+<figure class="wide tbl" id="table3"><figcaption><b>Table 3</b> <em>Age and Lived Duration of the Twins</em></figcaption><table class="stack">
+
+<thead>
+<tr class="header">
+<th>Traveler</th>
+<th>At home</th>
+<th>Traveler ages (s)</th>
+<th>Home ages (s)</th>
+<th>Traveler lives (percepts)</th>
+<th>Home lives (percepts)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>A</td>
+<td>60</td>
+<td>75</td>
+<td>978</td>
+<td>1,223</td>
+</tr>
+<tr class="even">
+<td>A</td>
+<td>B</td>
+<td>60</td>
+<td>75</td>
+<td>978</td>
+<td>628</td>
+</tr>
+<tr class="odd">
+<td>B</td>
+<td>A</td>
+<td>60</td>
+<td>75</td>
+<td>503</td>
+<td>1,223</td>
+</tr>
+</tbody>
+</table><p class="note"><em>Note.</em> β = 0.6 out and back. Calculated from the rates in Table 1. The seconds follow from special relativity and the percepts from the seconds and the rates.</p></figure>
+<p>What becomes of the statement that time itself passed more slowly for the traveler? It is an interpretation, and it adds nothing to the readings. The readings say that processes on two paths between the same two meetings have run through different numbers of cycles. Whoever says this has said everything that was measured. The two under the raven show why it is worth stopping there. In their case, too, one could say that time passed more slowly for A. Everyone would see at once that this is a manner of speaking.</p>
+<h2 id="is-it-really-slower">Is It Really Slower?</h2>
+<p>I have kept the pace hypothesis apart from the counting, and for a good reason. It is the point at which the theory is most exposed.</p>
+<p>That temporal resolution differs is well established. Across vertebrates the rate at which a flickering light fuses rises with metabolic rate and falls with body size, and Healy et al. (2013) suggest that small animals may in effect see movements more slowly than large ones. Healthy adults differ as well, by up to about 30 Hz, and most of this variance lies between persons and not between sessions (Haarlem et al., 2024). Whether the grain of vision depends on a rhythm of the brain is disputed. People with a faster alpha rhythm distinguished two flashes at shorter intervals in one study (Samaha &amp; Postle, 2015), and an extensive later study found no such relation (Buergers &amp; Noppeney, 2022). None of these measures counts percepts in the sense of RTC. They are at most indicators.</p>
+<p>It is another question whether a finer grain is lived as a slower pace, and some evidence speaks against it. Stetson et al. (2007) let people fall 31 m into a net. Afterward they judged their fall to have lasted about a third longer than the falls of others. While falling, however, they could not read a display that alternated too fast to be read under normal conditions. The authors concluded that the slowing belongs to memory and not to perception. For RTC this is a serious finding. It means that a long duration in retrospect does not show that percepts were thin. It would refute the pace hypothesis if percepts could be shown to have become thinner in the fall without anything being seen as slower. That was not measured. Lamprou-Kokolaki et al. (2024) found that scenes with more events were judged to be longer <em>and</em> to pass faster. Here the events were more in number in the scene and not in the observer, but the result shows that “long” and “slow” need not go together.</p>
+<p>So the claim has to be stated narrowly. It concerns neither how long the 20 seconds seemed afterward nor whether time dragged or flew. It concerns the change of the seen object from one percept to the next. If that change is smaller, there is more in between, and a movement with more in between is what we call slower when we compare two movements <em>within</em> one experience. The hypothesis extends this to two experiences. Whether it may be extended is what has to be found out, and for this we need a case in which both terms of the comparison fall into one person.</p>
+<p>There is such a case. The thickness of percepts varies in one person with arousal, fatigue, and illness. When it changes, the yardstick of yesterday is still effective in what earlier percepts have left ready. For a while the same raven should look slower or faster than ravens do. Then the readiness adapts, and the raven flies again as ravens fly. Of the two people under the bird this can never be known by looking. Of one person on two days it could be.</p>
+<h2 id="what-would-count-against-it">What Would Count Against It</h2>
+<p>The following outcomes are excluded. As in the earlier articles, a measure of completed turns must first be fixed on undisputed cases of perceiving.</p>
+<ol type="1">
+<li><em>One factor for one pair.</em> For two people and one sense, λ must not depend on how it is found. If the ratio of their least intervals for seeing two flashes as two, the ratio for telling which came first, and the ratio of their counted turns differ without any order, there is no common unit, and Equation 3 is empty.</li>
+<li><em>Composition.</em> For three people, λ<sub>AC</sub> must not differ systematically from λ<sub>AB</sub> · λ<sub>BC</sub>. If it did, the values would not be ratios of one quantity.</li>
+<li><em>Grain follows thickness.</em> Of two people, the one with thicker percepts must not be reliably better at reporting the order of phases within one wingbeat.</li>
+<li><em>Pace follows thickness within a person.</em> If the percepts of one person become thinner by a known factor, a film that is to look as it looked before must have to be played faster, at first by about this factor. If the thickness changes and the matching speed does not, the pace hypothesis is wrong. The counting and the transformation would survive, but they would no longer be about how fast anything is experienced to be.</li>
+<li><em>No help from motion.</em> At human speeds γ differs from 1 by less than one part in 10<sup>12</sup>. Differences in lived duration must not depend on relative motion as such. If they did, the separation of the two factors in Equation 7 would be mistaken.</li>
+</ol>
+<h2 id="limitations">Limitations</h2>
+<p><em>The algebra is simple.</em> Equation 7 results from a change of units, with a unit for each observer. Any quantity that is counted along a path could be put in the place of percepts, heartbeats for instance. The equations do not show that percepts exist or that they are the unit of experience. They show that <em>if</em> experience has a unit that differs from person to person, the relation between persons is lawful and reciprocal and fits together with the physics. Bergson’s critics could say that he had nothing to offer that would do this.</p>
+<p><em>Regular percepts.</em> The turns of the simulated observers are far more regular than percepts are likely to be. In real life the thickness will vary from one percept to the next, and λ will be a ratio of means with a spread.</p>
+<p><em>The mechanism is not established.</em> It is not known whether percepts form by relations of phase, and there is evidence against a general role of synchrony (see Hillenaar, 2026b). That thickness is governed by exhaustion and recovery is an assumption of the model. The constants matter: with some other combinations of <em>T</em><sub>1</sub> and <em>T</em><sub>2</sub> that I tried, the first pattern was held until the field was withdrawn, and no succession arose.</p>
+<p><em>One bird, one sense.</em> A person sees, hears, and feels her own weight on her feet at the same time. If the senses have different thicknesses, there are several counts in one person, and how they form one duration is an open question.</p>
+<p><em>Speeds of thought experiments.</em> Nobody has percepts at 60% of the speed of light. The velocities serve to show that the two factors are distinct. For all practical purposes the relativity of duration is a matter of λ.</p>
+<p><em>The spectator.</em> The film does what the article says that nobody can do. It lays two experiences side by side. The reader who compares the panels does so in percepts of his own, and his thickness has not been taken into account. He sees neither what A sees nor what B sees. He sees two ravens.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Two people have looked at a raven for 20 seconds. The clock gives one answer to the question how long this was, and it is the right answer to that question. Asked how much was lived, it has none. For the one it was 326 percepts and for the other 168, and between these numbers there is a factor that can be found, applied, and reversed. In the Lorentz transformation it stands beside the factor of relative motion. The one is the same seen from both sides. The other turns into its inverse. This is why the relativity of duration has no paradox. Neither of the two has claimed anything that the other must deny.</p>
+<p>Bergson was right that lived duration is not the time of the physicists. He was wrong in thinking that it therefore escapes their equations. One may put it in, provided that one does not forget what has been put in: not a medium, and not a dimension, but a number of filled units that somebody has lived.</p>
+<p>They lower their heads. “It took its time,” she says. “Yes,” he says. They mean the raven, and both are right.</p>
+
+<h2 id="references">References</h2><ol class="refs"><li id="ref-anthropic2026">Anthropic. (2026). <em>Claude</em> (Opus 5.6) [Large language model]. <a href="https://claude.ai">claude.ai</a></li><li id="ref-bailey1977">Bailey, J., Borer, K., Combley, F., Drumm, H., Krienen, F., Lange, F., Picasso, E., von Ruden, W., Farley, F. J. M., Field, J. H., Flegel, W., &amp; Hattersley, P. M. (1977). Measurements of relativistic time dilatation for positive and negative muons in a circular orbit. <em>Nature, 268</em>, 301–305. <a href="https://doi.org/10.1038/268301a0">doi.org/10.1038/268301a0</a></li><li id="ref-bergson1999">Bergson, H. (1999). <em>Duration and simultaneity: Bergson and the Einsteinian universe</em> (R. Durie, Ed.; M. Lewis &amp; R. Durie, Trans.). Clinamen Press. (Original work published 1922)</li><li id="ref-bondi1980">Bondi, H. (1980). <em>Relativity and common sense: A new approach to Einstein</em>. Dover Publications. (Original work published 1964)</li><li id="ref-buergers2022">Buergers, S., &amp; Noppeney, U. (2022). The role of alpha oscillations in temporal binding within and across the senses. <em>Nature Human Behaviour, 6</em>(5), 732–742. <a href="https://doi.org/10.1038/s41562-022-01294-x">doi.org/10.1038/s41562-022-01294-x</a></li><li id="ref-canales2016">Canales, J. (2016). <em>The physicist and the philosopher: Einstein, Bergson, and the debate that changed our understanding of time</em>. Princeton University Press.</li><li id="ref-darwin1957">Darwin, C. G. (1957). The clock paradox in relativity. <em>Nature, 180</em>, 976–977.</li><li id="ref-derbes2023">Derbes, D. (2023). <em>Special relativity and the twins: A review and a new approach</em>. arXiv. <a href="https://arxiv.org/abs/2307.00023">arxiv.org/abs/2307.00023</a></li><li id="ref-dolby2001">Dolby, C. E., &amp; Gull, S. F. (2001). On radar time and the twin “paradox”. <em>American Journal of Physics, 69</em>(12), 1257–1261. <a href="https://arxiv.org/abs/gr-qc/0104077">arxiv.org/abs/gr-qc/0104077</a></li><li id="ref-einstein1952">Einstein, A. (1952). On the electrodynamics of moving bodies. In H. A. Lorentz, A. Einstein, H. Minkowski, &amp; H. Weyl, <em>The principle of relativity</em> (W. Perrett &amp; G. B. Jeffery, Trans.; pp. 35–65). Dover Publications. (Original work published 1905)</li><li id="ref-einstein2002">Einstein, A. (2002). Dialogue about objections to the theory of relativity. In <em>The collected papers of Albert Einstein: Vol. 7. The Berlin years: Writings, 1918–1921</em> (English translation supplement; Doc. 13). Princeton University Press. (Original work published 1918)</li><li id="ref-haarlem2024">Haarlem, C. S., O’Connell, R. G., Mitchell, K. J., &amp; Jackson, A. L. (2024). The speed of sight: Individual variation in critical flicker fusion thresholds. <em>PLoS ONE, 19</em>(4), Article e0298007. <a href="https://doi.org/10.1371/journal.pone.0298007">doi.org/10.1371/journal.pone.0298007</a></li><li id="ref-hafele1972">Hafele, J. C., &amp; Keating, R. E. (1972). Around-the-world atomic clocks: Observed relativistic time gains. <em>Science, 177</em>(4044), 168–170. <a href="https://doi.org/10.1126/science.177.4044.168">doi.org/10.1126/science.177.4044.168</a></li><li id="ref-healy2013">Healy, K., McNally, L., Ruxton, G. D., Cooper, N., &amp; Jackson, A. L. (2013). Metabolic rate and body size are linked with perception of temporal information. <em>Animal Behaviour, 86</em>(4), 685–696. <a href="https://doi.org/10.1016/j.anbehav.2013.06.018">doi.org/10.1016/j.anbehav.2013.06.018</a></li><li id="ref-hillenaar2026a">Hillenaar, E. F. (2026a). <em>The flight of the raven: From access resonance to the flow of percepts</em> [Computer software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25693690">doi.org/10.5281/zenodo.25693690</a></li><li id="ref-hillenaar2026b">Hillenaar, E. F. (2026b). <em>From access resonance to the flow of percepts: A stepwise process model of conscious experience</em> [Working paper]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25696214">doi.org/10.5281/zenodo.25696214</a></li><li id="ref-hillenaar2026c">Hillenaar, E. F. (2026c). <em>From the flow of percepts to the resonating self: Memory, word, and dream in a process model of conscious experience</em> [Working paper]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25718227">doi.org/10.5281/zenodo.25718227</a></li><li id="ref-hillenaar2026d">Hillenaar, E. F. (2026d). <em>One raven, two observers: From the thickness of percepts to the relativity of duration</em> [Computer software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25750647">doi.org/10.5281/zenodo.25750647</a></li><li id="ref-james1890">James, W. (1890). <em>The principles of psychology</em> (Vol. 1). Henry Holt.</li><li id="ref-lamprou-kokolaki2024">Lamprou-Kokolaki, M., Nédélec, Y., Lhuillier, S., &amp; van Wassenhove, V. (2024). Distinctive features of experiential time: Duration, speed and event density. <em>Consciousness and Cognition, 118</em>, Article 103635. <a href="https://doi.org/10.1016/j.concog.2024.103635">doi.org/10.1016/j.concog.2024.103635</a></li><li id="ref-langevin1911">Langevin, P. (1911). L’évolution de l’espace et du temps. <em>Scientia, 10</em>, 31–54.</li><li id="ref-lee2017">Lee, G. (2017). Making sense of subjective time. In I. Phillips (Ed.), <em>The Routledge handbook of philosophy of temporal experience</em>. Routledge.</li><li id="ref-samaha2015">Samaha, J., &amp; Postle, B. R. (2015). The speed of alpha-band oscillations predicts the temporal resolution of visual perception. <em>Current Biology, 25</em>(22), 2985–2990. <a href="https://doi.org/10.1016/j.cub.2015.10.007">doi.org/10.1016/j.cub.2015.10.007</a></li><li id="ref-stetson2007">Stetson, C., Fiesta, M. P., &amp; Eagleman, D. M. (2007). Does time really slow down during a frightening event? <em>PLoS ONE, 2</em>(12), Article e1295. <a href="https://doi.org/10.1371/journal.pone.0001295">doi.org/10.1371/journal.pone.0001295</a></li><li id="ref-vonbaer1864">von Baer, K. E. (1864). Welche Auffassung der lebenden Natur ist die richtige? Und wie ist diese Auffassung auf die Entomologie anzuwenden? In <em>Reden gehalten in wissenschaftlichen Versammlungen und kleinere Aufsätze vermischten Inhalts</em> (Vol. 1). H. Schmitzdorff. (Lecture delivered 1860)</li><li id="ref-whitehead1967">Whitehead, A. N. (1967). <em>Science and the modern world</em>. The Free Press. (Original work published 1925)</li></ol>
+</main>
+<footer><p><b>How to cite.</b> Hillenaar, E. F. (2026). <em>From the thickness of percepts to the relativity of duration: Two observers, one raven, and the Lorentz transformation</em> [Working paper]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25750684">https://doi.org/10.5281/zenodo.25750684</a></p><p><b>About this publication.</b> Not peer reviewed. The model is developed at greater length in the author’s doctoral thesis, <em>The Resonating Self</em>, which is in preparation. The author has no conflicts of interest to disclose and received no funding. The film and its code: <a href="https://doi.org/10.5281/zenodo.25750647">doi.org/10.5281/zenodo.25750647</a>. The earlier articles: <a href="https://doi.org/10.5281/zenodo.25696214">doi.org/10.5281/zenodo.25696214</a> and <a href="https://doi.org/10.5281/zenodo.25718227">doi.org/10.5281/zenodo.25718227</a>.</p><p>© 2026 Edward F. Hillenaar. No human or animal data were collected or analyzed. Film and figures CC BY 4.0, code MIT; the film uses three.js (MIT).</p></footer>
+<script>
+{
+const $=i=>document.getElementById(i),root=document.documentElement;
+// light and dark
+const dark=()=>getComputedStyle(root).colorScheme==='dark'||(getComputedStyle(root).colorScheme!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches);
+const SUN='M12 7.5a4.5 4.5 0 1 0 0 9a4.5 4.5 0 1 0 0-9M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19',MOON='M20 14.5A8.5 8.5 0 0 1 9.5 4A8.5 8.5 0 1 0 20 14.5';
+const label=()=>{const d=dark();$('ico').setAttribute('d',d?SUN:MOON);$('mode').lastElementChild.textContent=d?'Light':'Dark';$('mode').setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode')};
+$('mode').onclick=()=>{const m=dark()?'light':'dark';root.dataset.mode=m;try{localStorage.setItem('raven-mode',m)}catch(e){}label()};
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',label);const themeObs=new MutationObserver(label);themeObs.observe(root,{attributes:true,attributeFilter:['data-theme']});label();
+// film: draw only while in view
+const film=$('film1');let on=true;const tell=()=>film.contentWindow?.postMessage({visible:on},'*');new IntersectionObserver(e=>{on=e[0].isIntersecting;tell()},{rootMargin:'80px'}).observe(film);addEventListener('message',e=>{if(e.data?.film)tell()});
+// section links
+const links=[...document.querySelectorAll('#toc a')],secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.hash==='#'+e.target.id;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})}),{rootMargin:'-10% 0px -80% 0px'});links.forEach(a=>{const t=document.querySelector(a.hash);if(t)secObs.observe(t)});
+// table labels for phones
+document.querySelectorAll('.stack').forEach(t=>{const h=[...t.rows[0].cells].map(c=>c.textContent);[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=h[i]))});
+const line=(p,c,w=1.6,x='')=>`<path d="M${p.map(a=>a.map(v=>v.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="var(${c})" stroke-width="${w}" stroke-linejoin="round" ${x}/>`;
+const tx=(x,y,s,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}">${s}</text>`;
+function axes(el,xr,yr,xt,yt,xl,yl){const W=el.clientWidth,H=el.clientHeight,l=38,b=38,t=20,r=10,X=v=>l+(v-xr[0])/(xr[1]-xr[0])*(W-l-r),Y=v=>H-b-(v-yr[0])/(yr[1]-yr[0])*(H-b-t);el.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const g=`<path d="M${l} ${t}V${H-b}H${W-r}" fill="none" stroke="var(--soft)"/>`+xt.map(v=>tx(X(v),H-b+16,v)).join('')+yt.map(v=>tx(l-6,Y(v)+4,v,'end')).join('')+tx((l+W-r)/2,H-3,xl)+tx(2,12,yl,'start');return{X,Y,g,W,H,t,b,r,l}}
+// two observers of your own
+const f2=x=>x.toFixed(2),f3=x=>x.toFixed(3);
+function calc(){const a=+$('da').value,b=+$('db').value,be=+$('be').value,l=a/b,g=1/Math.sqrt(1-be*be),k=Math.sqrt((1+be)/(1-be)),D=k/l,E=k*l,na=20000/a,nb=20000/b;
+ $('oa').textContent=a+' ms';$('ob').textContent=b+' ms';$('oe').textContent=f2(be);
+ const m=(p,q,x,s)=>`<i>T</i><sub>${p}</sub> = ${f2(x)} (<i>T</i><sub>${q}</sub> ${s} ${f2(be)} <i>X</i><sub>${q}</sub>)`;
+ $('say').innerHTML=`<b>λ = ${f2(l)}, γ = ${f2(g)}</b>From A to B: ${be?m('B','A',l*g,'−'):`<i>T</i><sub>B</sub> = ${f2(l)} <i>T</i><sub>A</sub>`}<br>From B to A: ${be?m('A','B',g/l,'+'):`<i>T</i><sub>A</sub> = ${f2(1/l)} <i>T</i><sub>B</sub>`}<br>The flight: ${Math.round(na)} percepts for A, ${Math.round(nb)} for B.`;
+ $('rt').innerHTML=[['Own percepts per signal',f3(D),f3(E)],['Product, square root: <i>k</i>',f3(Math.sqrt(D*E)),'the same'],['Quotient, square root: λ',f3(Math.sqrt(E/D)),f3(Math.sqrt(D/E))]].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+ const mx=Math.ceil(Math.max(na,nb)/200)*200,ax=axes($('fx'),[0,20],[0,mx],[0,5,10,15,20],[0,mx/2,mx],'Clock time (s)','Percepts');
+ $('fx').innerHTML=ax.g+line([[ax.X(0),ax.Y(0)],[ax.X(20),ax.Y(na)]],'--fill',2.6)+line([[ax.X(0),ax.Y(0)],[ax.X(20),ax.Y(nb)]],'--blue',2.6)+tx(ax.X(17),ax.Y(na*.85)-9,'A')+tx(ax.X(18.6),ax.Y(nb*.93)+16,'B')}
+for(const i of['da','db','be'])$(i).oninput=calc;$('sw').onclick=()=>{const v=$('da').value;$('da').value=$('db').value;$('db').value=v;calc()};
+new ResizeObserver(calc).observe($('fx'));
+}
+</script></body></html>
