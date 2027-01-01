@@ -74,14 +74,14 @@
     "href": "index.html#recent",
     "title": "Totale Gezondheid",
     "section": "Recent",
-    "text": "Recent\n\n\n\n\n\n\n\n\n\n\nEen andere korrel, geen verlies van wereld\n\n1 min\n\nIs vertraagde tijd een hallucinatie? Over tijdsdistortie en de dikte van percepts. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan de dikte van percepts naar de relativiteit van duur\n\n1 min\n\nTwee waarnemers zien dezelfde raaf en beleven een verschillende duur, met de interactieve 3D-film One Raven, Two Observers. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan de stroom van percepts naar het resonerende zelf\n\n1 min\n\nHoe een verleden kan antwoorden zonder dat het ergens bewaard ligt, met de interactieve 3D-film The Raven Remembered. Artikel in het Engels.\n\n\n\n28 dec 2026\n\n\n\n\n\n\nGeen overeenkomsten\n\nAlle artikelen →"
+    "text": "Recent\n\n\n\n\n\n\n\n\n\n\nVan de analogiekubus naar de dynamiek van percepts\n\n1 min\n\nWaarom een theorie van bewustzijn een proces nodig heeft. Artikel in het Engels.\n\n\n\n1 jan 2027\n\n\n\n\n\n\n\n\n\n\n\n\n\nEen andere korrel, geen verlies van wereld\n\n1 min\n\nIs vertraagde tijd een hallucinatie? Over tijdsdistortie en de dikte van percepts. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan de dikte van percepts naar de relativiteit van duur\n\n1 min\n\nTwee waarnemers zien dezelfde raaf en beleven een verschillende duur, met de interactieve 3D-film One Raven, Two Observers. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\nGeen overeenkomsten\n\nAlle artikelen →"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Downloads",
     "section": "",
-    "text": "Publicaties\n\nDe handleiding en de suite werken offline zonder installatie.\n\n\n\nFormaat\nTitel\nInhoud\n\n\n\n\n\nWebartikel\nA Change of Grain, Not a Loss of World\nVertraagde tijd als verandering van korrel, onderscheiden van hallucinatie. Engels.\nLezen\n\n\nWebartikel\nFrom the Thickness of Percepts to the Relativity of Duration\nTwee waarnemers, één raaf en de Lorentztransformatie, met de interactieve film One Raven, Two Observers. Engels.\nLezen\n\n\nWebartikel\nFrom the Flow of Percepts to the Resonating Self\nHoe een verleden kan antwoorden zonder dat het ergens bewaard ligt: geheugen, woord en droom, met de interactieve film The Raven Remembered. Engels.\nLezen\n\n\nWebartikel\nFrom Access Resonance to the Flow of Percepts\nHoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve film The Flight of the Raven. Engels.\nLezen\n\n\nPDF · 32 p.\nCalculus Companion Manual\nAfleidingen, voorbeelden en de R-bijlagen bij de RTC-modules.\nDownloaden\n\n\nHTML\nRTC Companion (compleet)\nDe hele suite in één bestand: handleiding NL en EN, rekenapp, R-omgeving.\nDownloaden\n\n\nTXT\nManual — brontekst\nDe platte tekst van de handleiding.\nDownloaden\n\n\nPNG\nPPTQ-paradox\nDezelfde metingen op een lineaire en een logaritmische schaal.\nDownloaden"
+    "text": "Publicaties\n\nDe handleiding en de suite werken offline zonder installatie.\n\n\n\nFormaat\nTitel\nInhoud\n\n\n\n\n\nWebartikel\nFrom the Analogy Cube to the Dynamics of Percepts\nWaarom een theorie van bewustzijn een proces nodig heeft, met een draaibare kubus en een simulatie die in de pagina loopt. Engels.\nLezen\n\n\nWebartikel\nA Change of Grain, Not a Loss of World\nVertraagde tijd als verandering van korrel, onderscheiden van hallucinatie. Engels.\nLezen\n\n\nWebartikel\nFrom the Thickness of Percepts to the Relativity of Duration\nTwee waarnemers, één raaf en de Lorentztransformatie, met de interactieve film One Raven, Two Observers. Engels.\nLezen\n\n\nWebartikel\nFrom the Flow of Percepts to the Resonating Self\nHoe een verleden kan antwoorden zonder dat het ergens bewaard ligt: geheugen, woord en droom, met de interactieve film The Raven Remembered. Engels.\nLezen\n\n\nWebartikel\nFrom Access Resonance to the Flow of Percepts\nHoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve film The Flight of the Raven. Engels.\nLezen\n\n\nPDF · 32 p.\nCalculus Companion Manual\nAfleidingen, voorbeelden en de R-bijlagen bij de RTC-modules.\nDownloaden\n\n\nHTML\nRTC Companion (compleet)\nDe hele suite in één bestand: handleiding NL en EN, rekenapp, R-omgeving.\nDownloaden\n\n\nTXT\nManual — brontekst\nDe platte tekst van de handleiding.\nDownloaden\n\n\nPNG\nPPTQ-paradox\nDezelfde metingen op een lineaire en een logaritmische schaal.\nDownloaden"
   },
   {
     "objectID": "posts/2026-07-14-mind-energy/index.html",
@@ -140,151 +140,116 @@
     "text": "Concept en publicatie\nZet draft: true in de YAML-kop en het artikel verschijnt niet in het overzicht. Zo staan halve stukken veilig in de repository zonder dat ze live gaan.\n---\ntitle: \"Werktitel\"\ndate: 2026-09-01\ndraft: true\n---"
   },
   {
-    "objectID": "posts/2026-12-29-change-of-grain/index.html",
-    "href": "posts/2026-12-29-change-of-grain/index.html",
-    "title": "Een andere korrel, geen verlies van wereld",
+    "objectID": "posts/2026-12-29-two-observers/index.html",
+    "href": "posts/2026-12-29-two-observers/index.html",
+    "title": "Van de dikte van percepts naar de relativiteit van duur",
     "section": "",
-    "text": "Onder invloed van LSD kan een beweging trager lijken te gaan. Dat wordt vaak in één adem genoemd met hallucineren. Dit artikel houdt de twee uit elkaar. Als percepts dunner worden, wordt de korrel van de ervaring fijner en lijkt de beweging trager, maar de band met de wereld blijft. Bij een hallucinatie valt juist die band weg.\nHet artikel bouwt voort op de relativiteit van duur. Het bespreekt ook bevindingen die de hypothese tegenspreken, en waaraan zij getoetst kan worden.\nBovenaan staat een animatie van dezelfde vogel in drie toestanden. De simulatie bevat geen gegevens van mensen. Het artikel is geen medisch advies en geen aanbeveling om middelen te gebruiken.\nLees het artikel"
+    "text": "Twee mensen zien dezelfde raaf langs de hemel vliegen. De klok geeft voor beiden twintig seconden aan. Maar als de percepts van de een dunner zijn dan die van de ander, passen er meer percepts in dezelfde vlucht en duurt die voor hem langer. Wie van de twee heeft gelijk?\nHet artikel gaat verder waar het vorige ophield. Het zet percepts op de plaats van de tijd in de Lorentztransformatie en vraagt wat er dan overblijft van het verschil tussen waarnemers. Een tegenhanger van de tweelingparadox ontstaat daarbij niet.\nDe film One Raven, Two Observers staat in het artikel zelf. De simulatie bevat geen gegevens van mensen; zij laat zien dat de hypothesen samengaan en bewijst ze niet.\nLees het artikel en bekijk de film"
   },
   {
-    "objectID": "en/theory.html",
-    "href": "en/theory.html",
+    "objectID": "en/payment-received.html",
+    "href": "en/payment-received.html",
+    "title": "Payment received",
+    "section": "",
+    "text": "Appointment\n\nThank you. Your payment has been received and the appointment is confirmed.\nYou will receive a confirmation by email within a few minutes. For a video conversation the meeting link is in the calendar invitation; for a phone conversation I will call you at the agreed time.\nYou can move or cancel free of charge up to 24 hours before the appointment. Send a message to totalegezondheidbv@gmail.com.\nBack to the homepage"
+  },
+  {
+    "objectID": "en/contact.html",
+    "href": "en/contact.html",
+    "title": "Get in touch",
+    "section": "",
+    "text": "Contact\n\nI usually reply within a few days. Prefer email? Write to totalegezondheidbv@gmail.com.\nWould you rather fix a moment straight away — by phone, by video, or at the practice? Pick a free slot via Schedule a conversation. The twenty-minute introduction is free.\n\n  \n  Name\n    \n  \n  Email address\n    \n  \n  Subject\n    \n      Research\n      Collaboration\n      Practice intake\n      Other\n    \n  \n  Message\n    \n  \n  Send\n\nThe form runs on Netlify Forms. Every submission lands in the Netlify dashboard, and is forwarded by email to totalegezondheidbv@gmail.com."
+  },
+  {
+    "objectID": "en/about.html",
+    "href": "en/about.html",
+    "title": "Edward F. Hillenaar",
+    "section": "",
+    "text": "In my practice Totale Gezondheid I work with EMDR and mindfulness; alongside that I write the Resonance Theory of Consciousness, an attempt to make conscious experience computable as a resonance state.\nThose two tracks sit closer together than they appear. In practice I see daily that the width of the experienced now changes under stress, attention and training. In the theory that same width is the quantity on which the model stands or falls."
+  },
+  {
+    "objectID": "en/about.html#why-this-site",
+    "href": "en/about.html#why-this-site",
+    "title": "Edward F. Hillenaar",
+    "section": "Why this site",
+    "text": "Why this site\nBecause a theory resting on formulas should also be inspectable as formulas. Everything here is runnable: the modules execute real R code in your browser, and every article comes from a Quarto document whose calculations ran at render time.\nResponses, objections and measurement data are welcome. Objections especially: the three open points in the theory chapter have not become smaller since I wrote them down."
+  },
+  {
+    "objectID": "en/therapy.html",
+    "href": "en/therapy.html",
+    "title": "Mindful Body Movement Reprocessing",
+    "section": "",
+    "text": "Therapy\nTwo methods: MBMR (this page) and the broader (Re-)Synchronising Therapy Method (STM), in which MBMR forms the physical backbone."
+  },
+  {
+    "objectID": "en/therapy.html#what-mbmr-is",
+    "href": "en/therapy.html#what-mbmr-is",
+    "title": "Mindful Body Movement Reprocessing",
+    "section": "What MBMR is",
+    "text": "What MBMR is\nA specific model of bilateral movement therapy for traumatic memories, whose central mechanism is the alternation of states of consciousness across two modalities: 1. Time (‘present’, ‘past’, ‘future’) and 2. Object of attention (‘internal stimulus’, ‘external stimulus’, ‘stimulus-free’)."
+  },
+  {
+    "objectID": "en/therapy.html#the-two-modalities",
+    "href": "en/therapy.html#the-two-modalities",
+    "title": "Mindful Body Movement Reprocessing",
+    "section": "The two modalities",
+    "text": "The two modalities\nThe alternation runs along two axes. Each session moves the client’s attention through the nine combinations these axes span together.\n\n\n\n1 · Time\n\npresent\npast\nfuture\n\n\n\n2 · Object of attention\n\ninternal stimulus\nexternal stimulus\nstimulus-free"
+  },
+  {
+    "objectID": "en/therapy.html#who-it-is-for",
+    "href": "en/therapy.html#who-it-is-for",
+    "title": "Mindful Body Movement Reprocessing",
+    "section": "Who it is for",
+    "text": "Who it is for\nThe method is used for:\n\nTrauma / PTSD\nAnxiety and panic\nBurn-out and overstrain\nDepressive complaints\nGrief and loss\nChronic stress\nPhysical tension complaints\nPersonal development (no complaint)"
+  },
+  {
+    "objectID": "en/therapy.html#practical",
+    "href": "en/therapy.html#practical",
+    "title": "Mindful Body Movement Reprocessing",
+    "section": "Practical",
+    "text": "Practical\nA 60-minute intake, in which psychodiagnostic assessment establishes the ‘avidya’ and ‘dukkha’ values using the assessment I developed. A movement therapy programme follows — for example Mindful Running Therapy (MHT) — running eight weeks, twice a week, with 90-minute sessions in a fixed format of my own design.\n\n\n\nIntake\n60 minutes, with psychodiagnostic assessment\n\n\nProgramme\n8 weeks, 2 sessions per week\n\n\nSession length\n90 minutes, fixed format\n\n\nExample\nMindful Running Therapy (MHT)"
+  },
+  {
+    "objectID": "en/therapy.html#in-preparation",
+    "href": "en/therapy.html#in-preparation",
+    "title": "Mindful Body Movement Reprocessing",
+    "section": "In preparation",
+    "text": "In preparation\nThree parts of this page follow once the accompanying text is ready.\nPhases of a session — the fixed format of the 90-minute session, phase by phase.\nGrounding and EMDR — where MBMR comes from, and how the method differs from EMDR.\nRelation to RTC — how the method connects to the ontology of the Resonating Self from the thesis. For now, see the theory page."
+  },
+  {
+    "objectID": "en/therapy.html#book-an-intake",
+    "href": "en/therapy.html#book-an-intake",
+    "title": "Mindful Body Movement Reprocessing",
+    "section": "Book an intake",
+    "text": "Book an intake\nA programme starts with a 60-minute intake. Get in touch to schedule one.\nTo the contact form"
+  },
+  {
+    "objectID": "en/thanks.html",
+    "href": "en/thanks.html",
+    "title": "Message sent",
+    "section": "",
+    "text": "Contact\n\nThank you. Your message has arrived and has been forwarded to totalegezondheidbv@gmail.com. I usually reply within a few days.\nBack to the homepage"
+  },
+  {
+    "objectID": "en/posts/2026-12-28-raven-remembered/index.html",
+    "href": "en/posts/2026-12-28-raven-remembered/index.html",
+    "title": "From the Flow of Percepts to the Resonating Self",
+    "section": "",
+    "text": "If an experience is a percept that forms and lets go again, how can a person have a past? This article goes on where the previous one ended. A percept leaves no picture of itself, but a readiness to resonate again. To remember is then to form a new percept from this inner resonance.\nA word holds no memory either. It is a vehicle: the same word evokes one thing in one person and another in the next, depending on what it was once heard with. The whole of these readinesses, renewed whenever it is used, is the resonating self.\nThe film The Raven Remembered is part of the article and follows the text. You can pause it and turn it. The simulation contains no human data; it shows that the hypotheses fit together and does not prove them.\nRead the article and watch the film"
+  },
+  {
+    "objectID": "en/posts/2026-12-27-flow-of-percepts/index.html",
+    "href": "en/posts/2026-12-27-flow-of-percepts/index.html",
+    "title": "From Access Resonance to the Flow of Percepts",
+    "section": "",
+    "text": "Why are processes in the brain accompanied by experience? This article shows what the question presupposes, and then describes step by step how an experience comes about according to the Resonance Theory of Consciousness: from a field that nobody experiences, by way of access resonance and a threshold, to a percept. A percept is not a still image. It is a dynamic unit, and the succession of percepts is the flight that you see.\nThe film The Flight of the Raven is part of the article and follows the steps. You can pause it and turn it. You can also remove a step from the simulation and see what is left of the flow. The simulation contains no brain data; it makes the model visible and does not prove it.\nRead the article and watch the film"
+  },
+  {
+    "objectID": "en/posts/2026-09-02-new-post/index.html",
+    "href": "en/posts/2026-09-02-new-post/index.html",
     "title": "Resonance Theory of Consciousness",
     "section": "",
-    "text": "Theory\nRTC describes conscious experience as a resonance state of a coupled oscillator field. The theory is built to be computable: every step below has a module in the suite."
-  },
-  {
-    "objectID": "en/theory.html#the-starting-point",
-    "href": "en/theory.html#the-starting-point",
-    "title": "Resonance Theory of Consciousness",
-    "section": "The starting point",
-    "text": "The starting point\nPerception is not instantaneous. What is experienced as one moment spans an interval of a few tens of milliseconds. RTC takes that interval, the perceptual time threshold \\tau, as its point of departure rather than as a measurement artefact."
-  },
-  {
-    "objectID": "en/theory.html#four-assumptions",
-    "href": "en/theory.html#four-assumptions",
-    "title": "Resonance Theory of Consciousness",
-    "section": "Four assumptions",
-    "text": "Four assumptions\n\nThe brain holds a large number of oscillators with differing natural frequencies.\nThose oscillators are mutually coupled with a strength K that can vary.\nConscious access relates to the degree of phase synchronisation, measured as order parameter R.\nAttention acts not as an extra signal but as a controller of K."
-  },
-  {
-    "objectID": "en/theory.html#the-order-parameter",
-    "href": "en/theory.html#the-order-parameter",
-    "title": "Resonance Theory of Consciousness",
-    "section": "The order parameter",
-    "text": "The order parameter\nIn the mean-field form of the Kuramoto model a single complex number summarises the state of the whole field:\nz = \\left\\langle e^{i\\theta_j} \\right\\rangle, \\qquad R = |z|, \\qquad \\Psi = \\arg(z)\n\\frac{d\\theta_i}{dt} = \\omega_i + K R \\sin(\\Psi - \\theta_i)\n\nkuramoto &lt;- function(N = 50, K = 2.0, dt = 0.01, steps = 2000, sd_omega = 0.5) {\n  set.seed(42)\n  omega &lt;- rnorm(N, 0, sd_omega); theta &lt;- runif(N, 0, 2 * pi)\n  R_hist &lt;- numeric(steps)\n  for (s in seq_len(steps)) {\n    z &lt;- mean(exp(1i * theta)); R &lt;- Mod(z); Psi &lt;- Arg(z)\n    theta &lt;- theta + dt * (omega + K * R * sin(Psi - theta))\n    R_hist[s] &lt;- R\n  }\n  R_hist\n}\nplot(kuramoto(), type = \"l\", ylim = c(0, 1), col = \"#00549c\",\n     xlab = \"iteration\", ylab = \"order parameter R\")\nabline(h = 0.6, lty = 2, col = \"#0099c8\")\n\n\n\n\n\n\n\nFigure 1: Order parameter R(t) at K = 2, N = 50 oscillators.\n\n\n\n\n\nAs K rises, R first stays low and noisy and then jumps within a short time. That sharp knee is the candidate mechanism for the on-or-off character of conscious access."
-  },
-  {
-    "objectID": "en/theory.html#from-synchronisation-to-energy",
-    "href": "en/theory.html#from-synchronisation-to-energy",
-    "title": "Resonance Theory of Consciousness",
-    "section": "From synchronisation to energy",
-    "text": "From synchronisation to energy\nA field integrating phase information across a window \\tau can distinguish 1/\\tau independent states per unit time. Assume this happens along three independent directions, and mental energy scales with the third power of that rate:\nE_m = \\frac{1}{\\tau^3}\nThe exponent therefore follows from the dimensionality assumption, not from a fit. That makes it testable: a measured slope clearly departing from -3 refutes the assumption, not merely the parameter."
-  },
-  {
-    "objectID": "en/theory.html#what-remains-open",
-    "href": "en/theory.html#what-remains-open",
-    "title": "Resonance Theory of Consciousness",
-    "section": "What remains open",
-    "text": "What remains open\n\nThe measurement procedure for \\tau is not calibrated across laboratories.\nThe unit of E_m is not fixed, so only ratios carry meaning.\nThe link between R and reported experience is correlational; the model does not yet yield an independent prediction that rules out the standard alternatives.\n\nThose three points are why the computing modules on this site are open. Anyone who wants to test the assumptions needs the code, not only the conclusion."
-  },
-  {
-    "objectID": "en/index.html",
-    "href": "en/index.html",
-    "title": "Total Health",
-    "section": "",
-    "text": "Practice for psychological guidance\n\n\n\nPsychological guidance, psychodiagnostics and movement therapy on the foundation of The Resonating Self: my ontology and applied theory of consciousness as resonance. Every formula behind it is runnable: open the suite, run the R code and download the result.\nBook a session Read the theory"
-  },
-  {
-    "objectID": "en/index.html#what-is-here",
-    "href": "en/index.html#what-is-here",
-    "title": "Total Health",
-    "section": "What is here",
-    "text": "What is here\n\n\n\nTherapy\nMBMR, bilateral movement therapy, and the broader (Re-)Synchronising Therapy Method (STM): for anxiety, trauma, burnout and more.\nGo to therapy →\n\n\nPsychodiagnostics\nMapping avidya and dukkha through the NVM, the SCL-90 and the UCL: the starting point of every trajectory.\nGo to psychodiagnostics →\n\n\nThe Resonating Self\nThe ontology and applied theory behind the practice: eight RTC modules, the full manual, and an R environment in the browser.\nGo to the suite →"
-  },
-  {
-    "objectID": "en/index.html#the-resonating-self-the-theory-behind-the-practice",
-    "href": "en/index.html#the-resonating-self-the-theory-behind-the-practice",
-    "title": "Total Health",
-    "section": "The Resonating Self: the theory behind the practice",
-    "text": "The Resonating Self: the theory behind the practice\nTotal Health works from The Resonating Self, my ontology of consciousness as resonance. The perceptual time threshold \\tau is the shortest duration within which two stimuli are still experienced as one moment. In RTC that threshold is not a by-product of perception but the base unit of the model.\nE_m = \\frac{1}{\\tau^3}\nThe same five measurements produce a paradox on a linear scale, and a straight line with slope -3 on a log-log scale.\n\ntau &lt;- c(0.100, 0.080, 0.062, 0.050, 0.042)\nEm  &lt;- 1 / tau^3\nfit &lt;- lm(log(Em) ~ log(tau))\n\nplot(log(tau), log(Em), pch = 19, col = \"#0099c8\",\n     xlab = \"ln tau\", ylab = \"ln Em\")\nabline(fit, col = \"#00549c\")\n\n\n\n\n\n\n\nFigure 1: Mind-Energy law: log-log check across five perceptual states.\n\n\n\n\n\nThe slope comes out at -3, as the law predicts."
-  },
-  {
-    "objectID": "en/index.html#recent",
-    "href": "en/index.html#recent",
-    "title": "Total Health",
-    "section": "Recent",
-    "text": "Recent\n\n\n\n\n\n\n\n\n\n\nResonance Theory of Consciousness\n\n2 min\n\n\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Change of Grain, Not a Loss of World\n\n1 min\n\nIs slowed time a hallucination? On time distortion and the thickness of percepts.\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom the Thickness of Percepts to the Relativity of Duration\n\n1 min\n\nTwo observers see the same raven and live through a different duration, with the interactive 3D film One Raven, Two Observers.\n\n\n\nDec 29, 2026\n\n\n\n\n\n\nNo matching items\n\nAll articles →"
-  },
-  {
-    "objectID": "en/publications.html",
-    "href": "en/publications.html",
-    "title": "Downloads",
-    "section": "",
-    "text": "Publications\n\nThe manual and the suite work offline without installation.\n\n\n\nFormat\nTitle\nContents\n\n\n\n\n\nWeb article\nA Change of Grain, Not a Loss of World\nSlowed time as a change of grain, distinguished from hallucination.\nRead\n\n\nWeb article\nFrom the Thickness of Percepts to the Relativity of Duration\nTwo observers, one raven, and the Lorentz transformation, with the interactive film One Raven, Two Observers.\nRead\n\n\nWeb article\nFrom the Flow of Percepts to the Resonating Self\nHow a past can answer without being kept anywhere: memory, word, and dream, with the interactive film The Raven Remembered.\nRead\n\n\nWeb article\nFrom Access Resonance to the Flow of Percepts\nHow a conscious experience comes about in eight steps, with the interactive film The Flight of the Raven.\nRead\n\n\nPDF · 32 pp.\nCalculus Companion Manual\nDerivations, worked examples and the R appendices for the RTC modules.\nDownload\n\n\nHTML\nRTC Companion (complete)\nThe entire suite in one file: manual, calculator, R environment.\nDownload\n\n\nTXT\nManual — source text\nThe plain text of the manual.\nDownload\n\n\nPNG\nPPTQ paradox\nThe same measurements on a linear and a logarithmic scale.\nDownload"
-  },
-  {
-    "objectID": "en/booking.html",
-    "href": "en/booking.html",
-    "title": "Schedule a conversation",
-    "section": "",
-    "text": "Book an appointment\n\nChoose a type of conversation, a moment that suits you, and how we speak: by phone, by video, or at the practice in Zwaag. The twenty-minute introduction is free and without obligation.\n\n\n  \n    1 · Type of conversation\n    \n      \n        Introductionfree\n        20 minutes\n        A short conversation to see whether the method suits you and whether it feels right. By phone or video. No obligation, no cost.\n      \n      \n        Intake conversation€ 100\n        60 minutes\n        The first of two intake conversations: introduction, complaints, background and what you are asking for. The psychodiagnostic assessment follows after this.\n      \n      \n        Follow-up session€ 100\n        60 minutes\n        A regular session within an ongoing programme, following the fixed session format. For clients who have already started.\n      \n      \n        Call-back requestfree\n        no fixed time\n        If none of the moments suit, or you would rather be called back when it works for you, leave your number and a preferred time of day.\n      \n    \n    For those who cannot afford the standard rate, the income-dependent rate applies. Choose the introduction in that case; we agree the rate together before anything is paid.\n  \n\n  \n    2 · How shall we speak?\n    \n    For a video call you receive the meeting link in the calendar invitation, along with the confirmation email.\n  \n\n  \n    3 · Date and time\n    \n      Choose a type of conversation first; the free moments then appear here.\n    \n  \n\n  \n    4 · Details and payment\n    \n      Payment in advance via iDEAL\n      You complete the booking at your own bank. iDEAL works with every Dutch bank:\n      \n        INGRabobankABN AMROSNSASNbunqKnabRegiobankRevolutTriodosVan Lanschot\n      \n      \n        Name\n        Email address\n        Phone number\n        What is it about?\n          Briefly, and without medical or sensitive details — we discuss those in the conversation.\n      \n      \n        Complete and pay with iDEAL\n        Free to move or cancel up to 24 hours before the appointment.\n      \n    \n  \n\n  No payment is needed for this conversation. You receive a confirmation straight away with the meeting link or the phone number.\n\n\n\n\n\n\n\nImportant\n\n\n\nIn acute distress or with thoughts of suicide this is not the place. Call your GP or the out-of-hours GP service, call 112, or call 113 Suicide Prevention (0800-0113, free, day and night)."
-  },
-  {
-    "objectID": "en/posts/2026-07-14-mind-energy/index.html",
-    "href": "en/posts/2026-07-14-mind-energy/index.html",
-    "title": "The Mind-Energy law and the third power",
-    "section": "",
-    "text": "The Mind-Energy law states that mental energy scales inversely with the third power of the perceptual time threshold:\nE_m = \\frac{1}{\\tau^3}\nThe threshold \\tau is the shortest interval within which two stimuli are still experienced as one moment. The exponent 3 is not a free parameter: it follows from the assumption that the perceptual field can divide along three independent directions, and that energy per direction runs linearly with the sampling rate 1/\\tau."
-  },
-  {
-    "objectID": "en/posts/2026-07-14-mind-energy/index.html#the-law",
-    "href": "en/posts/2026-07-14-mind-energy/index.html#the-law",
-    "title": "The Mind-Energy law and the third power",
-    "section": "",
-    "text": "The Mind-Energy law states that mental energy scales inversely with the third power of the perceptual time threshold:\nE_m = \\frac{1}{\\tau^3}\nThe threshold \\tau is the shortest interval within which two stimuli are still experienced as one moment. The exponent 3 is not a free parameter: it follows from the assumption that the perceptual field can divide along three independent directions, and that energy per direction runs linearly with the sampling rate 1/\\tau."
-  },
-  {
-    "objectID": "en/posts/2026-07-14-mind-energy/index.html#a-check-across-five-states",
-    "href": "en/posts/2026-07-14-mind-energy/index.html#a-check-across-five-states",
-    "title": "The Mind-Energy law and the third power",
-    "section": "A check across five states",
-    "text": "A check across five states\n\ntau &lt;- c(0.100, 0.080, 0.062, 0.050, 0.042)\nEm  &lt;- 1 / tau^3\nfit &lt;- lm(log(Em) ~ log(tau))\nsummary(fit)\n\n\nCall:\nlm(formula = log(Em) ~ log(tau))\n\nResiduals:\n         1          2          3          4          5 \n 2.151e-16 -1.204e-16 -4.494e-16  3.787e-16 -2.400e-17 \n\nCoefficients:\n              Estimate Std. Error    t value Pr(&gt;|t|)    \n(Intercept)  1.589e-15  1.461e-15  1.087e+00    0.356    \nlog(tau)    -3.000e+00  5.270e-16 -5.692e+15   &lt;2e-16 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 3.682e-16 on 3 degrees of freedom\nMultiple R-squared:      1, Adjusted R-squared:      1 \nF-statistic: 3.24e+31 on 1 and 3 DF,  p-value: &lt; 2.2e-16\n\n\nThe slope comes out at -3; deviations larger than 0.1 in practice point to a measurement error in \\tau, not an error in the law.\n\nplot(log(tau), log(Em), pch = 19, col = \"#0099c8\",\n     xlab = \"ln tau\", ylab = \"ln Em\")\nabline(fit, col = \"#00549c\")\n\n\n\n\n\n\n\nFigure 1: Log-log check: five states, slope −3.\n\n\n\n\n\nThe full calculation ships as a module in the suite. Run it there and download the table as CSV."
-  },
-  {
-    "objectID": "en/posts/2026-07-14-mind-energy/index.html#what-it-does-not-say",
-    "href": "en/posts/2026-07-14-mind-energy/index.html#what-it-does-not-say",
-    "title": "The Mind-Energy law and the third power",
-    "section": "What it does not say",
-    "text": "What it does not say\nThe law describes a scaling relation, not an absolute quantity. Without a calibrated unit for E_m only the ratio between two states carries meaning — which is exactly what the log-log form makes measurable."
-  },
-  {
-    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html",
-    "href": "en/posts/2026-01-19-quarto-workflow/index.html",
-    "title": "From .qmd to published article",
-    "section": "",
-    "text": "Write. New article: en/posts/YYYY-MM-DD-slug/index.qmd. The YAML header carries title, description, date, categories and image. The prose is markdown; calculations sit in R chunks.\nRender. In RStudio: Build → Render Website, or quarto render in the terminal. The result lands in _site/, including the figures the R chunks drew.\nPush. Source and _site/ go to GitHub in one commit.\nPublish. Netlify picks up _site and puts the new version live. No build step on the server."
-  },
-  {
-    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html#four-steps",
-    "href": "en/posts/2026-01-19-quarto-workflow/index.html#four-steps",
-    "title": "From .qmd to published article",
-    "section": "",
-    "text": "Write. New article: en/posts/YYYY-MM-DD-slug/index.qmd. The YAML header carries title, description, date, categories and image. The prose is markdown; calculations sit in R chunks.\nRender. In RStudio: Build → Render Website, or quarto render in the terminal. The result lands in _site/, including the figures the R chunks drew.\nPush. Source and _site/ go to GitHub in one commit.\nPublish. Netlify picks up _site and puts the new version live. No build step on the server."
-  },
-  {
-    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html#why-rendered-html-is-committed",
-    "href": "en/posts/2026-01-19-quarto-workflow/index.html#why-rendered-html-is-committed",
-    "title": "From .qmd to published article",
-    "section": "Why rendered HTML is committed",
-    "text": "Why rendered HTML is committed\nBecause the R chunks need packages and data that need not live on a build server. Rendering locally keeps output reproducible on one machine and the deploy simple: Netlify publishes what is there.\nfreeze: auto in _quarto.yml makes a chunk re-run only when its .qmd file changed. The stored results live in _freeze/ and are committed too."
-  },
-  {
-    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html#draft-and-publication",
-    "href": "en/posts/2026-01-19-quarto-workflow/index.html#draft-and-publication",
-    "title": "From .qmd to published article",
-    "section": "Draft and publication",
-    "text": "Draft and publication\nSet draft: true in the YAML header and the article stays out of the listing. Half-finished pieces sit safely in the repository without going live.\n---\ntitle: \"Working title\"\ndate: 2026-09-01\ndraft: true\n---"
+    "text": "1 Introduction\nThe Resonance Theory of Consciousness (RTC) proposes that Prima Experientia is the ontological substrate of reality.\nObservable perception is generated through a discrete psychophysical sampling process governed by the Psychophysical Time Quantum (PPTQ).\nThe relation between Mind-Energy and PPTQ is\nE_m=\\frac{1}{T^3}\nwhere\n\nT = PPTQ (seconds)\nE_m = Mind-Energy.\n\n\n\n2 Interactive RTC Simulator\nThe simulator below is implemented in Streamlit.\n\n\n\n\n3 Mathematical Model\n\n\nShow R/Python code\nimport numpy as np\n\npptq = 65      # milliseconds\n\nT = pptq/1000\n\nEm = 1/(T**3)\n\nprint(\"PPTQ:\",pptq,\"ms\")\nprint(\"Mind-Energy =\",Em)\n\n\nPPTQ: 65 ms\nMind-Energy = 3641.3290851160673\n\n\n\n\n4 Resonance Function\nRTC assumes that resonance unfolds continuously.\n\n\nShow R/Python code\nimport numpy as np\nimport matplotlib.pyplot as plt\n\npptq=65\n\nT=pptq/1000\n\ntime=np.linspace(0,2,3000)\n\nsignal=np.sin(2*np.pi*time/T)\n\nplt.figure(figsize=(12,4))\nplt.plot(time,signal)\nplt.xlabel(\"Time (s)\")\nplt.ylabel(\"Resonance\")\nplt.title(\"Continuous Prima Experientia\")\nplt.grid(True)\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n5 Constructed Temporality\nPerception is assumed to arise through sampling of continuous experience.\n\n\nShow R/Python code\nsample_times=np.arange(0,2,T)\n\nsamples=np.sin(2*np.pi*sample_times/T)\n\nplt.figure(figsize=(12,4))\nplt.plot(time,signal,color=\"gray\")\n\nplt.scatter(sample_times,samples,\n            color=\"red\",\n            s=40)\n\nplt.xlabel(\"Time (s)\")\nplt.ylabel(\"Experience\")\n\nplt.title(\"Sampling of Prima Experientia\")\n\nplt.grid(True)\n\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n6 Mind-Energy Curve\n\n\nShow R/Python code\npptq=np.linspace(20,200,400)\n\nT=pptq/1000\n\nEm=1/(T**3)\n\nplt.figure(figsize=(10,5))\n\nplt.plot(pptq,Em)\n\nplt.xlabel(\"PPTQ (ms)\")\n\nplt.ylabel(\"Mind-Energy\")\n\nplt.title(\"RTC Equation\")\n\nplt.grid(True)\n\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n7 RTC State Space\n\n\nShow R/Python code\nstates=[\"Psychosis\",\n        \"Healthy\",\n        \"Meditation\",\n        \"Depression\",\n        \"Deep Sleep\"]\n\npptq=[20,\n      65,\n      80,\n      130,\n      10000]\n\nenergy=1/((np.array(pptq)/1000)**3)\n\nplt.figure(figsize=(10,5))\n\nplt.bar(states,energy)\n\nplt.ylabel(\"Mind-Energy\")\n\nplt.title(\"RTC Mental States\")\n\nplt.xticks(rotation=25)\n\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n8 Ontological Operators\nRTC proposes four ontological operators\nM_{exp}\n=\n\\alpha I\n+\n\\beta C\n+\n\\gamma R\n+\n\\delta V\nwhere\n\nI = Inertia\nC = Cohesion\nR = Radiation\nV = Vibration\n\nThese operators continuously generate Prima Experientia.\n\n\n9 Conclusions\nThe integration of Quarto and Streamlit enables an interactive scientific publication in which theory, mathematical derivations, simulations and visualizations coexist in a single document.\n\n\n10 References\n\n\n\n\n\n\n\n\n\n\nReferences\n\nBergson, Henri. 1889. Time and Free Will: An Essay on the Immediate Data of Consciousness. London: George Allen; Unwin.\n\n\n———. 1911. Creative Evolution. New York: Henry Holt; Company.\n\n\nBohm, David. 1980. Wholeness and the Implicate Order. London: Routledge.\n\n\nChalmers, David J. 1995. “Facing up to the Problem of Consciousness.” Journal of Consciousness Studies 2 (3): 200–219.\n\n\nGoff, Philip. 2019. Galileo’s Error: Foundations for a New Science of Consciousness. New York: Pantheon Books.\n\n\nHanh, Thich Nhat. 1998. The Heart of the Buddha’s Teaching. New York: Broadway Books.\n\n\nHusserl, Edmund. 1913. Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy. The Hague: Martinus Nijhoff.\n\n\nJames, William. 1890. The Principles of Psychology. New York: Henry Holt; Company.\n\n\nKastrup, Bernardo. 2019. The Idea of the World: A Multi-Disciplinary Argument for the Mental Nature of Reality. Winchester: John Hunt Publishing.\n\n\nKoch, Christof. 2012. Consciousness: Confessions of a Romantic Reductionist. Cambridge, MA: MIT Press.\n\n\nKristofferson, A. B. 1980. “A Quantitative Model of Temporal Discrimination and Temporal Order Judgment.” Perception and Psychophysics 27: 105–12.\n\n\nLibet, Benjamin, Edward W. Wright, B. Feinstein, and D. K. Pearl. 1979. “Subjective Referral of the Timing for a Conscious Sensory Experience.” Brain 102: 193–224.\n\n\nMerleau-Ponty, Maurice. 1945. Phenomenology of Perception. London: Routledge.\n\n\nNāgārjuna. 2003. The Fundamental Wisdom of the Middle Way. New York: Oxford University Press.\n\n\nNagel, Thomas. 1974. “What Is It Like to Be a Bat?” The Philosophical Review 83 (4): 435–50.\n\n\nNishida, Kitarō. 1921. An Inquiry into the Good. Yokohama: The Maruzen Company.\n\n\nPauli, Wolfgang. 1955. The Influence of Archetypal Ideas on the Scientific Theories of Kepler. New York: Pantheon.\n\n\nPöppel, Ernst. 1978. “Time Perception.” Handbook of Sensory Physiology 8: 713–29.\n\n\nPribram, Karl H. 1991. Brain and Perception: Holonomy and Structure in Figural Processing. Hillsdale, NJ: Lawrence Erlbaum.\n\n\nStrawson, Galen. 2006. “Realistic Monism: Why Physicalism Entails Panpsychism.” Journal of Consciousness Studies 13 (10–11): 3–31.\n\n\nTononi, Giulio. 2012. PHI: A Voyage from the Brain to the Soul. New York: Pantheon Books.\n\n\nWhitehead, Alfred North. 1929. Process and Reality: An Essay in Cosmology. New York: Macmillan."
   },
   {
     "objectID": "en/posts/2026-12-29-two-observers/index.html",
@@ -375,7 +340,7 @@
     "href": "en/research.html",
     "title": "Research line",
     "section": "",
-    "text": "Research\n\nOnly the pieces carrying the RTC category. Essays and notes sit in the blog.\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Year - Oldest\n      \n      \n        Year - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nYear\n\n\n\nTitle\n\n\n\nSummary\n\n\n\n\n\n\n\n\nDec 29, 2026\n\n\nA Change of Grain, Not a Loss of World\n\n\nIs slowed time a hallucination? On time distortion and the thickness of percepts. \n\n\n\n\n\n\nDec 29, 2026\n\n\nFrom the Thickness of Percepts to the Relativity of Duration\n\n\nTwo observers see the same raven and live through a different duration, with the interactive 3D film One Raven, Two Observers. \n\n\n\n\n\n\nDec 28, 2026\n\n\nFrom the Flow of Percepts to the Resonating Self\n\n\nHow a past can answer without being kept anywhere, with the interactive 3D film The Raven Remembered. \n\n\n\n\n\n\nDec 27, 2026\n\n\nFrom Access Resonance to the Flow of Percepts\n\n\nHow a conscious experience comes about in eight steps, with the interactive 3D film The Flight of the Raven. \n\n\n\n\n\n\nJul 14, 2026\n\n\nThe Mind-Energy law and the third power\n\n\nWhy mental energy scales as 1/τ³, and what a log-log check across five states shows. \n\n\n\n\n\n\nNo matching items"
+    "text": "Research\n\nOnly the pieces carrying the RTC category. Essays and notes sit in the blog.\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Year - Oldest\n      \n      \n        Year - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nYear\n\n\n\nTitle\n\n\n\nSummary\n\n\n\n\n\n\n\n\nJan 1, 2027\n\n\nFrom the Analogy Cube to the Dynamics of Percepts\n\n\nWhy a theory of consciousness needs a process. \n\n\n\n\n\n\nDec 29, 2026\n\n\nA Change of Grain, Not a Loss of World\n\n\nIs slowed time a hallucination? On time distortion and the thickness of percepts. \n\n\n\n\n\n\nDec 29, 2026\n\n\nFrom the Thickness of Percepts to the Relativity of Duration\n\n\nTwo observers see the same raven and live through a different duration, with the interactive 3D film One Raven, Two Observers. \n\n\n\n\n\n\nDec 28, 2026\n\n\nFrom the Flow of Percepts to the Resonating Self\n\n\nHow a past can answer without being kept anywhere, with the interactive 3D film The Raven Remembered. \n\n\n\n\n\n\nDec 27, 2026\n\n\nFrom Access Resonance to the Flow of Percepts\n\n\nHow a conscious experience comes about in eight steps, with the interactive 3D film The Flight of the Raven. \n\n\n\n\n\n\nJul 14, 2026\n\n\nThe Mind-Energy law and the third power\n\n\nWhy mental energy scales as 1/τ³, and what a log-log check across five states shows. \n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "afspraak.html",
@@ -389,14 +354,14 @@
     "href": "blog.html",
     "title": "Artikelen en notities",
     "section": "",
-    "text": "Blog\n\nElk stuk is een Quarto-document waarvan de berekeningen bij het renderen echt zijn uitgevoerd. De bron van elk artikel staat in de repository.\n\n\n\n\n\n\n\n\n\n\nEen andere korrel, geen verlies van wereld\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nIs vertraagde tijd een hallucinatie? Over tijdsdistortie en de dikte van percepts. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan de dikte van percepts naar de relativiteit van duur\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nTwee waarnemers zien dezelfde raaf en beleven een verschillende duur, met de interactieve 3D-film One Raven, Two Observers. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan de stroom van percepts naar het resonerende zelf\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nHoe een verleden kan antwoorden zonder dat het ergens bewaard ligt, met de interactieve 3D-film The Raven Remembered. Artikel in het Engels.\n\n\n\n28 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan accessresonantie naar de stroom van percepts\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nHoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve 3D-film The Flight of the Raven. Artikel in het Engels.\n\n\n\n27 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nDe Mind-Energy-wet en de derde macht\n\n1 min\n\n\nRTC\n\nMind-Energy\n\nwiskunde\n\n\n\nWaarom mentale energie schaalt met 1/τ³, en wat een log-log-controle op vijf toestanden laat zien.\n\n\n\n14 jul 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan .qmd naar gepubliceerd artikel\n\n1 min\n\n\nwerkwijze\n\nQuarto\n\n\n\nHoe elk artikel op deze site ontstaat: schrijven in RStudio, renderen, pushen naar GitHub, Netlify publiceert.\n\n\n\n19 jan 2026\n\n\n\n\n\n\nGeen overeenkomsten"
+    "text": "Blog\n\nElk stuk is een Quarto-document waarvan de berekeningen bij het renderen echt zijn uitgevoerd. De bron van elk artikel staat in de repository.\n\n\n\n\n\n\n\n\n\n\nVan de analogiekubus naar de dynamiek van percepts\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nWaarom een theorie van bewustzijn een proces nodig heeft. Artikel in het Engels.\n\n\n\n1 jan 2027\n\n\n\n\n\n\n\n\n\n\n\n\n\nEen andere korrel, geen verlies van wereld\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nIs vertraagde tijd een hallucinatie? Over tijdsdistortie en de dikte van percepts. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan de dikte van percepts naar de relativiteit van duur\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nTwee waarnemers zien dezelfde raaf en beleven een verschillende duur, met de interactieve 3D-film One Raven, Two Observers. Artikel in het Engels.\n\n\n\n29 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan de stroom van percepts naar het resonerende zelf\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nHoe een verleden kan antwoorden zonder dat het ergens bewaard ligt, met de interactieve 3D-film The Raven Remembered. Artikel in het Engels.\n\n\n\n28 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan accessresonantie naar de stroom van percepts\n\n1 min\n\n\nRTC\n\nfilosofie\n\n\n\nHoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve 3D-film The Flight of the Raven. Artikel in het Engels.\n\n\n\n27 dec 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nDe Mind-Energy-wet en de derde macht\n\n1 min\n\n\nRTC\n\nMind-Energy\n\nwiskunde\n\n\n\nWaarom mentale energie schaalt met 1/τ³, en wat een log-log-controle op vijf toestanden laat zien.\n\n\n\n14 jul 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVan .qmd naar gepubliceerd artikel\n\n1 min\n\n\nwerkwijze\n\nQuarto\n\n\n\nHoe elk artikel op deze site ontstaat: schrijven in RStudio, renderen, pushen naar GitHub, Netlify publiceert.\n\n\n\n19 jan 2026\n\n\n\n\n\n\nGeen overeenkomsten"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Onderzoekslijn",
     "section": "",
-    "text": "Onderzoek\n\nAlleen de stukken met de categorie RTC. Essays en notities staan in de blog.\n\n\n   \n    \n    \n      Sorteer op\n      Standaard\n      \n        Jaar - Oudste\n      \n      \n        Jaar - Nieuwste\n      \n      \n        Titel\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nJaar\n\n\n\nTitel\n\n\n\nSamenvatting\n\n\n\n\n\n\n\n\n29 dec 2026\n\n\nEen andere korrel, geen verlies van wereld\n\n\nIs vertraagde tijd een hallucinatie? Over tijdsdistortie en de dikte van percepts. Artikel in het Engels. \n\n\n\n\n\n\n29 dec 2026\n\n\nVan de dikte van percepts naar de relativiteit van duur\n\n\nTwee waarnemers zien dezelfde raaf en beleven een verschillende duur, met de interactieve 3D-film One Raven, Two Observers. Artikel in het Engels. \n\n\n\n\n\n\n28 dec 2026\n\n\nVan de stroom van percepts naar het resonerende zelf\n\n\nHoe een verleden kan antwoorden zonder dat het ergens bewaard ligt, met de interactieve 3D-film The Raven Remembered. Artikel in het Engels. \n\n\n\n\n\n\n27 dec 2026\n\n\nVan accessresonantie naar de stroom van percepts\n\n\nHoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve 3D-film The Flight of the Raven. Artikel in het Engels. \n\n\n\n\n\n\n14 jul 2026\n\n\nDe Mind-Energy-wet en de derde macht\n\n\nWaarom mentale energie schaalt met 1/τ³, en wat een log-log-controle op vijf toestanden laat zien. \n\n\n\n\n\n\nGeen overeenkomsten"
+    "text": "Onderzoek\n\nAlleen de stukken met de categorie RTC. Essays en notities staan in de blog.\n\n\n   \n    \n    \n      Sorteer op\n      Standaard\n      \n        Jaar - Oudste\n      \n      \n        Jaar - Nieuwste\n      \n      \n        Titel\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nJaar\n\n\n\nTitel\n\n\n\nSamenvatting\n\n\n\n\n\n\n\n\n1 jan 2027\n\n\nVan de analogiekubus naar de dynamiek van percepts\n\n\nWaarom een theorie van bewustzijn een proces nodig heeft. Artikel in het Engels. \n\n\n\n\n\n\n29 dec 2026\n\n\nEen andere korrel, geen verlies van wereld\n\n\nIs vertraagde tijd een hallucinatie? Over tijdsdistortie en de dikte van percepts. Artikel in het Engels. \n\n\n\n\n\n\n29 dec 2026\n\n\nVan de dikte van percepts naar de relativiteit van duur\n\n\nTwee waarnemers zien dezelfde raaf en beleven een verschillende duur, met de interactieve 3D-film One Raven, Two Observers. Artikel in het Engels. \n\n\n\n\n\n\n28 dec 2026\n\n\nVan de stroom van percepts naar het resonerende zelf\n\n\nHoe een verleden kan antwoorden zonder dat het ergens bewaard ligt, met de interactieve 3D-film The Raven Remembered. Artikel in het Engels. \n\n\n\n\n\n\n27 dec 2026\n\n\nVan accessresonantie naar de stroom van percepts\n\n\nHoe een bewuste ervaring in acht stappen tot stand komt, met de interactieve 3D-film The Flight of the Raven. Artikel in het Engels. \n\n\n\n\n\n\n14 jul 2026\n\n\nDe Mind-Energy-wet en de derde macht\n\n\nWaarom mentale energie schaalt met 1/τ³, en wat een log-log-controle op vijf toestanden laat zien. \n\n\n\n\n\n\nGeen overeenkomsten"
   },
   {
     "objectID": "stm.html",
@@ -480,7 +445,7 @@
     "href": "en/blog.html",
     "title": "Articles and notes",
     "section": "",
-    "text": "Blog\n\nEvery piece is a Quarto document whose calculations genuinely ran at render time. The source of each article sits in the repository.\n\n\n\n\n\n\n\n\n\n\nResonance Theory of Consciousness\n\n2 min\n\n\nwerkwijze\n\nQuarto\n\n\n\n\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Change of Grain, Not a Loss of World\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nIs slowed time a hallucination? On time distortion and the thickness of percepts.\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom the Thickness of Percepts to the Relativity of Duration\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nTwo observers see the same raven and live through a different duration, with the interactive 3D film One Raven, Two Observers.\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom the Flow of Percepts to the Resonating Self\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nHow a past can answer without being kept anywhere, with the interactive 3D film The Raven Remembered.\n\n\n\nDec 28, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Access Resonance to the Flow of Percepts\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nHow a conscious experience comes about in eight steps, with the interactive 3D film The Flight of the Raven.\n\n\n\nDec 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Mind-Energy law and the third power\n\n1 min\n\n\nRTC\n\nMind-Energy\n\nmathematics\n\n\n\nWhy mental energy scales as 1/τ³, and what a log-log check across five states shows.\n\n\n\nJul 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom .qmd to published article\n\n1 min\n\n\nworkflow\n\nQuarto\n\n\n\nHow every article on this site comes about: write in RStudio, render, push to GitHub, Netlify publishes.\n\n\n\nJan 19, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Blog\n\nEvery piece is a Quarto document whose calculations genuinely ran at render time. The source of each article sits in the repository.\n\n\n\n\n\n\n\n\n\n\nFrom the Analogy Cube to the Dynamics of Percepts\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nWhy a theory of consciousness needs a process.\n\n\n\nJan 1, 2027\n\n\n\n\n\n\n\n\n\n\n\n\n\nResonance Theory of Consciousness\n\n2 min\n\n\nwerkwijze\n\nQuarto\n\n\n\n\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Change of Grain, Not a Loss of World\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nIs slowed time a hallucination? On time distortion and the thickness of percepts.\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom the Thickness of Percepts to the Relativity of Duration\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nTwo observers see the same raven and live through a different duration, with the interactive 3D film One Raven, Two Observers.\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom the Flow of Percepts to the Resonating Self\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nHow a past can answer without being kept anywhere, with the interactive 3D film The Raven Remembered.\n\n\n\nDec 28, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Access Resonance to the Flow of Percepts\n\n1 min\n\n\nRTC\n\nphilosophy\n\n\n\nHow a conscious experience comes about in eight steps, with the interactive 3D film The Flight of the Raven.\n\n\n\nDec 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Mind-Energy law and the third power\n\n1 min\n\n\nRTC\n\nMind-Energy\n\nmathematics\n\n\n\nWhy mental energy scales as 1/τ³, and what a log-log check across five states shows.\n\n\n\nJul 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrom .qmd to published article\n\n1 min\n\n\nworkflow\n\nQuarto\n\n\n\nHow every article on this site comes about: write in RStudio, render, push to GitHub, Netlify publishes.\n\n\n\nJan 19, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "en/posts/2026-12-29-change-of-grain/index.html",
@@ -490,116 +455,165 @@
     "text": "Under LSD a movement can seem to slow down. This is often mentioned in one breath with hallucination. The article keeps the two apart. When percepts become thinner, the grain of experience becomes finer and the movement seems slower, but the relation to the world is kept. In a hallucination it is this relation that is lost.\nThe article builds on the relativity of duration. It also discusses findings that speak against the hypothesis, and how it could be tested.\nAt the top there is an animation of the same bird in three states. The simulation contains no human data. The article is not medical advice or a recommendation to use any substance.\nRead the article"
   },
   {
-    "objectID": "en/posts/2026-09-02-new-post/index.html",
-    "href": "en/posts/2026-09-02-new-post/index.html",
+    "objectID": "en/posts/2027-01-01-analogy-cube/index.html",
+    "href": "en/posts/2027-01-01-analogy-cube/index.html",
+    "title": "From the Analogy Cube to the Dynamics of Percepts",
+    "section": "",
+    "text": "Put four philosophers at one table and ask them what an experience is. Each can see what the others lack, and at the end of the evening the explanatory gap is as wide as it was. This article shows that their positions have one form in common: a proportion between four terms has been read as an identity.\nA cube shows how far theories have gone in this. Of the 200 theories placed on it, 150 lie on the back face and none on the front. What is missing in between is a passage, and a passage can be described only as a process. A small model of coupled rhythms shows that such a process is possible. The Resonance Theory of Consciousness says what this has to do with experience, and what would refute it.\nAt the top there is a cube you can turn, and further down a simulation that runs in the page. The simulation contains no human data, and the theories were placed by the author.\nRead the article"
+  },
+  {
+    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html",
+    "href": "en/posts/2026-01-19-quarto-workflow/index.html",
+    "title": "From .qmd to published article",
+    "section": "",
+    "text": "Write. New article: en/posts/YYYY-MM-DD-slug/index.qmd. The YAML header carries title, description, date, categories and image. The prose is markdown; calculations sit in R chunks.\nRender. In RStudio: Build → Render Website, or quarto render in the terminal. The result lands in _site/, including the figures the R chunks drew.\nPush. Source and _site/ go to GitHub in one commit.\nPublish. Netlify picks up _site and puts the new version live. No build step on the server."
+  },
+  {
+    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html#four-steps",
+    "href": "en/posts/2026-01-19-quarto-workflow/index.html#four-steps",
+    "title": "From .qmd to published article",
+    "section": "",
+    "text": "Write. New article: en/posts/YYYY-MM-DD-slug/index.qmd. The YAML header carries title, description, date, categories and image. The prose is markdown; calculations sit in R chunks.\nRender. In RStudio: Build → Render Website, or quarto render in the terminal. The result lands in _site/, including the figures the R chunks drew.\nPush. Source and _site/ go to GitHub in one commit.\nPublish. Netlify picks up _site and puts the new version live. No build step on the server."
+  },
+  {
+    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html#why-rendered-html-is-committed",
+    "href": "en/posts/2026-01-19-quarto-workflow/index.html#why-rendered-html-is-committed",
+    "title": "From .qmd to published article",
+    "section": "Why rendered HTML is committed",
+    "text": "Why rendered HTML is committed\nBecause the R chunks need packages and data that need not live on a build server. Rendering locally keeps output reproducible on one machine and the deploy simple: Netlify publishes what is there.\nfreeze: auto in _quarto.yml makes a chunk re-run only when its .qmd file changed. The stored results live in _freeze/ and are committed too."
+  },
+  {
+    "objectID": "en/posts/2026-01-19-quarto-workflow/index.html#draft-and-publication",
+    "href": "en/posts/2026-01-19-quarto-workflow/index.html#draft-and-publication",
+    "title": "From .qmd to published article",
+    "section": "Draft and publication",
+    "text": "Draft and publication\nSet draft: true in the YAML header and the article stays out of the listing. Half-finished pieces sit safely in the repository without going live.\n---\ntitle: \"Working title\"\ndate: 2026-09-01\ndraft: true\n---"
+  },
+  {
+    "objectID": "en/posts/2026-07-14-mind-energy/index.html",
+    "href": "en/posts/2026-07-14-mind-energy/index.html",
+    "title": "The Mind-Energy law and the third power",
+    "section": "",
+    "text": "The Mind-Energy law states that mental energy scales inversely with the third power of the perceptual time threshold:\nE_m = \\frac{1}{\\tau^3}\nThe threshold \\tau is the shortest interval within which two stimuli are still experienced as one moment. The exponent 3 is not a free parameter: it follows from the assumption that the perceptual field can divide along three independent directions, and that energy per direction runs linearly with the sampling rate 1/\\tau."
+  },
+  {
+    "objectID": "en/posts/2026-07-14-mind-energy/index.html#the-law",
+    "href": "en/posts/2026-07-14-mind-energy/index.html#the-law",
+    "title": "The Mind-Energy law and the third power",
+    "section": "",
+    "text": "The Mind-Energy law states that mental energy scales inversely with the third power of the perceptual time threshold:\nE_m = \\frac{1}{\\tau^3}\nThe threshold \\tau is the shortest interval within which two stimuli are still experienced as one moment. The exponent 3 is not a free parameter: it follows from the assumption that the perceptual field can divide along three independent directions, and that energy per direction runs linearly with the sampling rate 1/\\tau."
+  },
+  {
+    "objectID": "en/posts/2026-07-14-mind-energy/index.html#a-check-across-five-states",
+    "href": "en/posts/2026-07-14-mind-energy/index.html#a-check-across-five-states",
+    "title": "The Mind-Energy law and the third power",
+    "section": "A check across five states",
+    "text": "A check across five states\n\ntau &lt;- c(0.100, 0.080, 0.062, 0.050, 0.042)\nEm  &lt;- 1 / tau^3\nfit &lt;- lm(log(Em) ~ log(tau))\nsummary(fit)\n\n\nCall:\nlm(formula = log(Em) ~ log(tau))\n\nResiduals:\n         1          2          3          4          5 \n 2.151e-16 -1.204e-16 -4.494e-16  3.787e-16 -2.400e-17 \n\nCoefficients:\n              Estimate Std. Error    t value Pr(&gt;|t|)    \n(Intercept)  1.589e-15  1.461e-15  1.087e+00    0.356    \nlog(tau)    -3.000e+00  5.270e-16 -5.692e+15   &lt;2e-16 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 3.682e-16 on 3 degrees of freedom\nMultiple R-squared:      1, Adjusted R-squared:      1 \nF-statistic: 3.24e+31 on 1 and 3 DF,  p-value: &lt; 2.2e-16\n\n\nThe slope comes out at -3; deviations larger than 0.1 in practice point to a measurement error in \\tau, not an error in the law.\n\nplot(log(tau), log(Em), pch = 19, col = \"#0099c8\",\n     xlab = \"ln tau\", ylab = \"ln Em\")\nabline(fit, col = \"#00549c\")\n\n\n\n\n\n\n\nFigure 1: Log-log check: five states, slope −3.\n\n\n\n\n\nThe full calculation ships as a module in the suite. Run it there and download the table as CSV."
+  },
+  {
+    "objectID": "en/posts/2026-07-14-mind-energy/index.html#what-it-does-not-say",
+    "href": "en/posts/2026-07-14-mind-energy/index.html#what-it-does-not-say",
+    "title": "The Mind-Energy law and the third power",
+    "section": "What it does not say",
+    "text": "What it does not say\nThe law describes a scaling relation, not an absolute quantity. Without a calibrated unit for E_m only the ratio between two states carries meaning — which is exactly what the log-log form makes measurable."
+  },
+  {
+    "objectID": "en/booking.html",
+    "href": "en/booking.html",
+    "title": "Schedule a conversation",
+    "section": "",
+    "text": "Book an appointment\n\nChoose a type of conversation, a moment that suits you, and how we speak: by phone, by video, or at the practice in Zwaag. The twenty-minute introduction is free and without obligation.\n\n\n  \n    1 · Type of conversation\n    \n      \n        Introductionfree\n        20 minutes\n        A short conversation to see whether the method suits you and whether it feels right. By phone or video. No obligation, no cost.\n      \n      \n        Intake conversation€ 100\n        60 minutes\n        The first of two intake conversations: introduction, complaints, background and what you are asking for. The psychodiagnostic assessment follows after this.\n      \n      \n        Follow-up session€ 100\n        60 minutes\n        A regular session within an ongoing programme, following the fixed session format. For clients who have already started.\n      \n      \n        Call-back requestfree\n        no fixed time\n        If none of the moments suit, or you would rather be called back when it works for you, leave your number and a preferred time of day.\n      \n    \n    For those who cannot afford the standard rate, the income-dependent rate applies. Choose the introduction in that case; we agree the rate together before anything is paid.\n  \n\n  \n    2 · How shall we speak?\n    \n    For a video call you receive the meeting link in the calendar invitation, along with the confirmation email.\n  \n\n  \n    3 · Date and time\n    \n      Choose a type of conversation first; the free moments then appear here.\n    \n  \n\n  \n    4 · Details and payment\n    \n      Payment in advance via iDEAL\n      You complete the booking at your own bank. iDEAL works with every Dutch bank:\n      \n        INGRabobankABN AMROSNSASNbunqKnabRegiobankRevolutTriodosVan Lanschot\n      \n      \n        Name\n        Email address\n        Phone number\n        What is it about?\n          Briefly, and without medical or sensitive details — we discuss those in the conversation.\n      \n      \n        Complete and pay with iDEAL\n        Free to move or cancel up to 24 hours before the appointment.\n      \n    \n  \n\n  No payment is needed for this conversation. You receive a confirmation straight away with the meeting link or the phone number.\n\n\n\n\n\n\n\nImportant\n\n\n\nIn acute distress or with thoughts of suicide this is not the place. Call your GP or the out-of-hours GP service, call 112, or call 113 Suicide Prevention (0800-0113, free, day and night)."
+  },
+  {
+    "objectID": "en/publications.html",
+    "href": "en/publications.html",
+    "title": "Downloads",
+    "section": "",
+    "text": "Publications\n\nThe manual and the suite work offline without installation.\n\n\n\nFormat\nTitle\nContents\n\n\n\n\n\nWeb article\nFrom the Analogy Cube to the Dynamics of Percepts\nWhy a theory of consciousness needs a process, with a cube you can turn and a simulation that runs in the page.\nRead\n\n\nWeb article\nA Change of Grain, Not a Loss of World\nSlowed time as a change of grain, distinguished from hallucination.\nRead\n\n\nWeb article\nFrom the Thickness of Percepts to the Relativity of Duration\nTwo observers, one raven, and the Lorentz transformation, with the interactive film One Raven, Two Observers.\nRead\n\n\nWeb article\nFrom the Flow of Percepts to the Resonating Self\nHow a past can answer without being kept anywhere: memory, word, and dream, with the interactive film The Raven Remembered.\nRead\n\n\nWeb article\nFrom Access Resonance to the Flow of Percepts\nHow a conscious experience comes about in eight steps, with the interactive film The Flight of the Raven.\nRead\n\n\nPDF · 32 pp.\nCalculus Companion Manual\nDerivations, worked examples and the R appendices for the RTC modules.\nDownload\n\n\nHTML\nRTC Companion (complete)\nThe entire suite in one file: manual, calculator, R environment.\nDownload\n\n\nTXT\nManual — source text\nThe plain text of the manual.\nDownload\n\n\nPNG\nPPTQ paradox\nThe same measurements on a linear and a logarithmic scale.\nDownload"
+  },
+  {
+    "objectID": "en/index.html",
+    "href": "en/index.html",
+    "title": "Total Health",
+    "section": "",
+    "text": "Practice for psychological guidance\n\n\n\nPsychological guidance, psychodiagnostics and movement therapy on the foundation of The Resonating Self: my ontology and applied theory of consciousness as resonance. Every formula behind it is runnable: open the suite, run the R code and download the result.\nBook a session Read the theory"
+  },
+  {
+    "objectID": "en/index.html#what-is-here",
+    "href": "en/index.html#what-is-here",
+    "title": "Total Health",
+    "section": "What is here",
+    "text": "What is here\n\n\n\nTherapy\nMBMR, bilateral movement therapy, and the broader (Re-)Synchronising Therapy Method (STM): for anxiety, trauma, burnout and more.\nGo to therapy →\n\n\nPsychodiagnostics\nMapping avidya and dukkha through the NVM, the SCL-90 and the UCL: the starting point of every trajectory.\nGo to psychodiagnostics →\n\n\nThe Resonating Self\nThe ontology and applied theory behind the practice: eight RTC modules, the full manual, and an R environment in the browser.\nGo to the suite →"
+  },
+  {
+    "objectID": "en/index.html#the-resonating-self-the-theory-behind-the-practice",
+    "href": "en/index.html#the-resonating-self-the-theory-behind-the-practice",
+    "title": "Total Health",
+    "section": "The Resonating Self: the theory behind the practice",
+    "text": "The Resonating Self: the theory behind the practice\nTotal Health works from The Resonating Self, my ontology of consciousness as resonance. The perceptual time threshold \\tau is the shortest duration within which two stimuli are still experienced as one moment. In RTC that threshold is not a by-product of perception but the base unit of the model.\nE_m = \\frac{1}{\\tau^3}\nThe same five measurements produce a paradox on a linear scale, and a straight line with slope -3 on a log-log scale.\n\ntau &lt;- c(0.100, 0.080, 0.062, 0.050, 0.042)\nEm  &lt;- 1 / tau^3\nfit &lt;- lm(log(Em) ~ log(tau))\n\nplot(log(tau), log(Em), pch = 19, col = \"#0099c8\",\n     xlab = \"ln tau\", ylab = \"ln Em\")\nabline(fit, col = \"#00549c\")\n\n\n\n\n\n\n\nFigure 1: Mind-Energy law: log-log check across five perceptual states.\n\n\n\n\n\nThe slope comes out at -3, as the law predicts."
+  },
+  {
+    "objectID": "en/index.html#recent",
+    "href": "en/index.html#recent",
+    "title": "Total Health",
+    "section": "Recent",
+    "text": "Recent\n\n\n\n\n\n\n\n\n\n\nFrom the Analogy Cube to the Dynamics of Percepts\n\n1 min\n\nWhy a theory of consciousness needs a process.\n\n\n\nJan 1, 2027\n\n\n\n\n\n\n\n\n\n\n\n\n\nResonance Theory of Consciousness\n\n2 min\n\n\n\n\n\nDec 29, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nA Change of Grain, Not a Loss of World\n\n1 min\n\nIs slowed time a hallucination? On time distortion and the thickness of percepts.\n\n\n\nDec 29, 2026\n\n\n\n\n\n\nNo matching items\n\nAll articles →"
+  },
+  {
+    "objectID": "en/theory.html",
+    "href": "en/theory.html",
     "title": "Resonance Theory of Consciousness",
     "section": "",
-    "text": "1 Introduction\nThe Resonance Theory of Consciousness (RTC) proposes that Prima Experientia is the ontological substrate of reality.\nObservable perception is generated through a discrete psychophysical sampling process governed by the Psychophysical Time Quantum (PPTQ).\nThe relation between Mind-Energy and PPTQ is\nE_m=\\frac{1}{T^3}\nwhere\n\nT = PPTQ (seconds)\nE_m = Mind-Energy.\n\n\n\n2 Interactive RTC Simulator\nThe simulator below is implemented in Streamlit.\n\n\n\n\n3 Mathematical Model\n\n\nShow R/Python code\nimport numpy as np\n\npptq = 65      # milliseconds\n\nT = pptq/1000\n\nEm = 1/(T**3)\n\nprint(\"PPTQ:\",pptq,\"ms\")\nprint(\"Mind-Energy =\",Em)\n\n\nPPTQ: 65 ms\nMind-Energy = 3641.3290851160673\n\n\n\n\n4 Resonance Function\nRTC assumes that resonance unfolds continuously.\n\n\nShow R/Python code\nimport numpy as np\nimport matplotlib.pyplot as plt\n\npptq=65\n\nT=pptq/1000\n\ntime=np.linspace(0,2,3000)\n\nsignal=np.sin(2*np.pi*time/T)\n\nplt.figure(figsize=(12,4))\nplt.plot(time,signal)\nplt.xlabel(\"Time (s)\")\nplt.ylabel(\"Resonance\")\nplt.title(\"Continuous Prima Experientia\")\nplt.grid(True)\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n5 Constructed Temporality\nPerception is assumed to arise through sampling of continuous experience.\n\n\nShow R/Python code\nsample_times=np.arange(0,2,T)\n\nsamples=np.sin(2*np.pi*sample_times/T)\n\nplt.figure(figsize=(12,4))\nplt.plot(time,signal,color=\"gray\")\n\nplt.scatter(sample_times,samples,\n            color=\"red\",\n            s=40)\n\nplt.xlabel(\"Time (s)\")\nplt.ylabel(\"Experience\")\n\nplt.title(\"Sampling of Prima Experientia\")\n\nplt.grid(True)\n\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n6 Mind-Energy Curve\n\n\nShow R/Python code\npptq=np.linspace(20,200,400)\n\nT=pptq/1000\n\nEm=1/(T**3)\n\nplt.figure(figsize=(10,5))\n\nplt.plot(pptq,Em)\n\nplt.xlabel(\"PPTQ (ms)\")\n\nplt.ylabel(\"Mind-Energy\")\n\nplt.title(\"RTC Equation\")\n\nplt.grid(True)\n\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n7 RTC State Space\n\n\nShow R/Python code\nstates=[\"Psychosis\",\n        \"Healthy\",\n        \"Meditation\",\n        \"Depression\",\n        \"Deep Sleep\"]\n\npptq=[20,\n      65,\n      80,\n      130,\n      10000]\n\nenergy=1/((np.array(pptq)/1000)**3)\n\nplt.figure(figsize=(10,5))\n\nplt.bar(states,energy)\n\nplt.ylabel(\"Mind-Energy\")\n\nplt.title(\"RTC Mental States\")\n\nplt.xticks(rotation=25)\n\nplt.show()\n\n\n\n\n\n\n\n\n\n\n\n8 Ontological Operators\nRTC proposes four ontological operators\nM_{exp}\n=\n\\alpha I\n+\n\\beta C\n+\n\\gamma R\n+\n\\delta V\nwhere\n\nI = Inertia\nC = Cohesion\nR = Radiation\nV = Vibration\n\nThese operators continuously generate Prima Experientia.\n\n\n9 Conclusions\nThe integration of Quarto and Streamlit enables an interactive scientific publication in which theory, mathematical derivations, simulations and visualizations coexist in a single document.\n\n\n10 References\n\n\n\n\n\n\n\n\n\n\nReferences\n\nBergson, Henri. 1889. Time and Free Will: An Essay on the Immediate Data of Consciousness. London: George Allen; Unwin.\n\n\n———. 1911. Creative Evolution. New York: Henry Holt; Company.\n\n\nBohm, David. 1980. Wholeness and the Implicate Order. London: Routledge.\n\n\nChalmers, David J. 1995. “Facing up to the Problem of Consciousness.” Journal of Consciousness Studies 2 (3): 200–219.\n\n\nGoff, Philip. 2019. Galileo’s Error: Foundations for a New Science of Consciousness. New York: Pantheon Books.\n\n\nHanh, Thich Nhat. 1998. The Heart of the Buddha’s Teaching. New York: Broadway Books.\n\n\nHusserl, Edmund. 1913. Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy. The Hague: Martinus Nijhoff.\n\n\nJames, William. 1890. The Principles of Psychology. New York: Henry Holt; Company.\n\n\nKastrup, Bernardo. 2019. The Idea of the World: A Multi-Disciplinary Argument for the Mental Nature of Reality. Winchester: John Hunt Publishing.\n\n\nKoch, Christof. 2012. Consciousness: Confessions of a Romantic Reductionist. Cambridge, MA: MIT Press.\n\n\nKristofferson, A. B. 1980. “A Quantitative Model of Temporal Discrimination and Temporal Order Judgment.” Perception and Psychophysics 27: 105–12.\n\n\nLibet, Benjamin, Edward W. Wright, B. Feinstein, and D. K. Pearl. 1979. “Subjective Referral of the Timing for a Conscious Sensory Experience.” Brain 102: 193–224.\n\n\nMerleau-Ponty, Maurice. 1945. Phenomenology of Perception. London: Routledge.\n\n\nNāgārjuna. 2003. The Fundamental Wisdom of the Middle Way. New York: Oxford University Press.\n\n\nNagel, Thomas. 1974. “What Is It Like to Be a Bat?” The Philosophical Review 83 (4): 435–50.\n\n\nNishida, Kitarō. 1921. An Inquiry into the Good. Yokohama: The Maruzen Company.\n\n\nPauli, Wolfgang. 1955. The Influence of Archetypal Ideas on the Scientific Theories of Kepler. New York: Pantheon.\n\n\nPöppel, Ernst. 1978. “Time Perception.” Handbook of Sensory Physiology 8: 713–29.\n\n\nPribram, Karl H. 1991. Brain and Perception: Holonomy and Structure in Figural Processing. Hillsdale, NJ: Lawrence Erlbaum.\n\n\nStrawson, Galen. 2006. “Realistic Monism: Why Physicalism Entails Panpsychism.” Journal of Consciousness Studies 13 (10–11): 3–31.\n\n\nTononi, Giulio. 2012. PHI: A Voyage from the Brain to the Soul. New York: Pantheon Books.\n\n\nWhitehead, Alfred North. 1929. Process and Reality: An Essay in Cosmology. New York: Macmillan."
+    "text": "Theory\nRTC describes conscious experience as a resonance state of a coupled oscillator field. The theory is built to be computable: every step below has a module in the suite."
   },
   {
-    "objectID": "en/posts/2026-12-27-flow-of-percepts/index.html",
-    "href": "en/posts/2026-12-27-flow-of-percepts/index.html",
-    "title": "From Access Resonance to the Flow of Percepts",
+    "objectID": "en/theory.html#the-starting-point",
+    "href": "en/theory.html#the-starting-point",
+    "title": "Resonance Theory of Consciousness",
+    "section": "The starting point",
+    "text": "The starting point\nPerception is not instantaneous. What is experienced as one moment spans an interval of a few tens of milliseconds. RTC takes that interval, the perceptual time threshold \\tau, as its point of departure rather than as a measurement artefact."
+  },
+  {
+    "objectID": "en/theory.html#four-assumptions",
+    "href": "en/theory.html#four-assumptions",
+    "title": "Resonance Theory of Consciousness",
+    "section": "Four assumptions",
+    "text": "Four assumptions\n\nThe brain holds a large number of oscillators with differing natural frequencies.\nThose oscillators are mutually coupled with a strength K that can vary.\nConscious access relates to the degree of phase synchronisation, measured as order parameter R.\nAttention acts not as an extra signal but as a controller of K."
+  },
+  {
+    "objectID": "en/theory.html#the-order-parameter",
+    "href": "en/theory.html#the-order-parameter",
+    "title": "Resonance Theory of Consciousness",
+    "section": "The order parameter",
+    "text": "The order parameter\nIn the mean-field form of the Kuramoto model a single complex number summarises the state of the whole field:\nz = \\left\\langle e^{i\\theta_j} \\right\\rangle, \\qquad R = |z|, \\qquad \\Psi = \\arg(z)\n\\frac{d\\theta_i}{dt} = \\omega_i + K R \\sin(\\Psi - \\theta_i)\n\nkuramoto &lt;- function(N = 50, K = 2.0, dt = 0.01, steps = 2000, sd_omega = 0.5) {\n  set.seed(42)\n  omega &lt;- rnorm(N, 0, sd_omega); theta &lt;- runif(N, 0, 2 * pi)\n  R_hist &lt;- numeric(steps)\n  for (s in seq_len(steps)) {\n    z &lt;- mean(exp(1i * theta)); R &lt;- Mod(z); Psi &lt;- Arg(z)\n    theta &lt;- theta + dt * (omega + K * R * sin(Psi - theta))\n    R_hist[s] &lt;- R\n  }\n  R_hist\n}\nplot(kuramoto(), type = \"l\", ylim = c(0, 1), col = \"#00549c\",\n     xlab = \"iteration\", ylab = \"order parameter R\")\nabline(h = 0.6, lty = 2, col = \"#0099c8\")\n\n\n\n\n\n\n\nFigure 1: Order parameter R(t) at K = 2, N = 50 oscillators.\n\n\n\n\n\nAs K rises, R first stays low and noisy and then jumps within a short time. That sharp knee is the candidate mechanism for the on-or-off character of conscious access."
+  },
+  {
+    "objectID": "en/theory.html#from-synchronisation-to-energy",
+    "href": "en/theory.html#from-synchronisation-to-energy",
+    "title": "Resonance Theory of Consciousness",
+    "section": "From synchronisation to energy",
+    "text": "From synchronisation to energy\nA field integrating phase information across a window \\tau can distinguish 1/\\tau independent states per unit time. Assume this happens along three independent directions, and mental energy scales with the third power of that rate:\nE_m = \\frac{1}{\\tau^3}\nThe exponent therefore follows from the dimensionality assumption, not from a fit. That makes it testable: a measured slope clearly departing from -3 refutes the assumption, not merely the parameter."
+  },
+  {
+    "objectID": "en/theory.html#what-remains-open",
+    "href": "en/theory.html#what-remains-open",
+    "title": "Resonance Theory of Consciousness",
+    "section": "What remains open",
+    "text": "What remains open\n\nThe measurement procedure for \\tau is not calibrated across laboratories.\nThe unit of E_m is not fixed, so only ratios carry meaning.\nThe link between R and reported experience is correlational; the model does not yet yield an independent prediction that rules out the standard alternatives.\n\nThose three points are why the computing modules on this site are open. Anyone who wants to test the assumptions needs the code, not only the conclusion."
+  },
+  {
+    "objectID": "posts/2026-12-29-change-of-grain/index.html",
+    "href": "posts/2026-12-29-change-of-grain/index.html",
+    "title": "Een andere korrel, geen verlies van wereld",
     "section": "",
-    "text": "Why are processes in the brain accompanied by experience? This article shows what the question presupposes, and then describes step by step how an experience comes about according to the Resonance Theory of Consciousness: from a field that nobody experiences, by way of access resonance and a threshold, to a percept. A percept is not a still image. It is a dynamic unit, and the succession of percepts is the flight that you see.\nThe film The Flight of the Raven is part of the article and follows the steps. You can pause it and turn it. You can also remove a step from the simulation and see what is left of the flow. The simulation contains no brain data; it makes the model visible and does not prove it.\nRead the article and watch the film"
+    "text": "Onder invloed van LSD kan een beweging trager lijken te gaan. Dat wordt vaak in één adem genoemd met hallucineren. Dit artikel houdt de twee uit elkaar. Als percepts dunner worden, wordt de korrel van de ervaring fijner en lijkt de beweging trager, maar de band met de wereld blijft. Bij een hallucinatie valt juist die band weg.\nHet artikel bouwt voort op de relativiteit van duur. Het bespreekt ook bevindingen die de hypothese tegenspreken, en waaraan zij getoetst kan worden.\nBovenaan staat een animatie van dezelfde vogel in drie toestanden. De simulatie bevat geen gegevens van mensen. Het artikel is geen medisch advies en geen aanbeveling om middelen te gebruiken.\nLees het artikel"
   },
   {
-    "objectID": "en/posts/2026-12-28-raven-remembered/index.html",
-    "href": "en/posts/2026-12-28-raven-remembered/index.html",
-    "title": "From the Flow of Percepts to the Resonating Self",
+    "objectID": "posts/2027-01-01-analogy-cube/index.html",
+    "href": "posts/2027-01-01-analogy-cube/index.html",
+    "title": "Van de analogiekubus naar de dynamiek van percepts",
     "section": "",
-    "text": "If an experience is a percept that forms and lets go again, how can a person have a past? This article goes on where the previous one ended. A percept leaves no picture of itself, but a readiness to resonate again. To remember is then to form a new percept from this inner resonance.\nA word holds no memory either. It is a vehicle: the same word evokes one thing in one person and another in the next, depending on what it was once heard with. The whole of these readinesses, renewed whenever it is used, is the resonating self.\nThe film The Raven Remembered is part of the article and follows the text. You can pause it and turn it. The simulation contains no human data; it shows that the hypotheses fit together and does not prove them.\nRead the article and watch the film"
-  },
-  {
-    "objectID": "en/thanks.html",
-    "href": "en/thanks.html",
-    "title": "Message sent",
-    "section": "",
-    "text": "Contact\n\nThank you. Your message has arrived and has been forwarded to totalegezondheidbv@gmail.com. I usually reply within a few days.\nBack to the homepage"
-  },
-  {
-    "objectID": "en/therapy.html",
-    "href": "en/therapy.html",
-    "title": "Mindful Body Movement Reprocessing",
-    "section": "",
-    "text": "Therapy\nTwo methods: MBMR (this page) and the broader (Re-)Synchronising Therapy Method (STM), in which MBMR forms the physical backbone."
-  },
-  {
-    "objectID": "en/therapy.html#what-mbmr-is",
-    "href": "en/therapy.html#what-mbmr-is",
-    "title": "Mindful Body Movement Reprocessing",
-    "section": "What MBMR is",
-    "text": "What MBMR is\nA specific model of bilateral movement therapy for traumatic memories, whose central mechanism is the alternation of states of consciousness across two modalities: 1. Time (‘present’, ‘past’, ‘future’) and 2. Object of attention (‘internal stimulus’, ‘external stimulus’, ‘stimulus-free’)."
-  },
-  {
-    "objectID": "en/therapy.html#the-two-modalities",
-    "href": "en/therapy.html#the-two-modalities",
-    "title": "Mindful Body Movement Reprocessing",
-    "section": "The two modalities",
-    "text": "The two modalities\nThe alternation runs along two axes. Each session moves the client’s attention through the nine combinations these axes span together.\n\n\n\n1 · Time\n\npresent\npast\nfuture\n\n\n\n2 · Object of attention\n\ninternal stimulus\nexternal stimulus\nstimulus-free"
-  },
-  {
-    "objectID": "en/therapy.html#who-it-is-for",
-    "href": "en/therapy.html#who-it-is-for",
-    "title": "Mindful Body Movement Reprocessing",
-    "section": "Who it is for",
-    "text": "Who it is for\nThe method is used for:\n\nTrauma / PTSD\nAnxiety and panic\nBurn-out and overstrain\nDepressive complaints\nGrief and loss\nChronic stress\nPhysical tension complaints\nPersonal development (no complaint)"
-  },
-  {
-    "objectID": "en/therapy.html#practical",
-    "href": "en/therapy.html#practical",
-    "title": "Mindful Body Movement Reprocessing",
-    "section": "Practical",
-    "text": "Practical\nA 60-minute intake, in which psychodiagnostic assessment establishes the ‘avidya’ and ‘dukkha’ values using the assessment I developed. A movement therapy programme follows — for example Mindful Running Therapy (MHT) — running eight weeks, twice a week, with 90-minute sessions in a fixed format of my own design.\n\n\n\nIntake\n60 minutes, with psychodiagnostic assessment\n\n\nProgramme\n8 weeks, 2 sessions per week\n\n\nSession length\n90 minutes, fixed format\n\n\nExample\nMindful Running Therapy (MHT)"
-  },
-  {
-    "objectID": "en/therapy.html#in-preparation",
-    "href": "en/therapy.html#in-preparation",
-    "title": "Mindful Body Movement Reprocessing",
-    "section": "In preparation",
-    "text": "In preparation\nThree parts of this page follow once the accompanying text is ready.\nPhases of a session — the fixed format of the 90-minute session, phase by phase.\nGrounding and EMDR — where MBMR comes from, and how the method differs from EMDR.\nRelation to RTC — how the method connects to the ontology of the Resonating Self from the thesis. For now, see the theory page."
-  },
-  {
-    "objectID": "en/therapy.html#book-an-intake",
-    "href": "en/therapy.html#book-an-intake",
-    "title": "Mindful Body Movement Reprocessing",
-    "section": "Book an intake",
-    "text": "Book an intake\nA programme starts with a 60-minute intake. Get in touch to schedule one.\nTo the contact form"
-  },
-  {
-    "objectID": "en/about.html",
-    "href": "en/about.html",
-    "title": "Edward F. Hillenaar",
-    "section": "",
-    "text": "In my practice Totale Gezondheid I work with EMDR and mindfulness; alongside that I write the Resonance Theory of Consciousness, an attempt to make conscious experience computable as a resonance state.\nThose two tracks sit closer together than they appear. In practice I see daily that the width of the experienced now changes under stress, attention and training. In the theory that same width is the quantity on which the model stands or falls."
-  },
-  {
-    "objectID": "en/about.html#why-this-site",
-    "href": "en/about.html#why-this-site",
-    "title": "Edward F. Hillenaar",
-    "section": "Why this site",
-    "text": "Why this site\nBecause a theory resting on formulas should also be inspectable as formulas. Everything here is runnable: the modules execute real R code in your browser, and every article comes from a Quarto document whose calculations ran at render time.\nResponses, objections and measurement data are welcome. Objections especially: the three open points in the theory chapter have not become smaller since I wrote them down."
-  },
-  {
-    "objectID": "en/contact.html",
-    "href": "en/contact.html",
-    "title": "Get in touch",
-    "section": "",
-    "text": "Contact\n\nI usually reply within a few days. Prefer email? Write to totalegezondheidbv@gmail.com.\nWould you rather fix a moment straight away — by phone, by video, or at the practice? Pick a free slot via Schedule a conversation. The twenty-minute introduction is free.\n\n  \n  Name\n    \n  \n  Email address\n    \n  \n  Subject\n    \n      Research\n      Collaboration\n      Practice intake\n      Other\n    \n  \n  Message\n    \n  \n  Send\n\nThe form runs on Netlify Forms. Every submission lands in the Netlify dashboard, and is forwarded by email to totalegezondheidbv@gmail.com."
-  },
-  {
-    "objectID": "en/payment-received.html",
-    "href": "en/payment-received.html",
-    "title": "Payment received",
-    "section": "",
-    "text": "Appointment\n\nThank you. Your payment has been received and the appointment is confirmed.\nYou will receive a confirmation by email within a few minutes. For a video conversation the meeting link is in the calendar invitation; for a phone conversation I will call you at the agreed time.\nYou can move or cancel free of charge up to 24 hours before the appointment. Send a message to totalegezondheidbv@gmail.com.\nBack to the homepage"
-  },
-  {
-    "objectID": "posts/2026-12-29-two-observers/index.html",
-    "href": "posts/2026-12-29-two-observers/index.html",
-    "title": "Van de dikte van percepts naar de relativiteit van duur",
-    "section": "",
-    "text": "Twee mensen zien dezelfde raaf langs de hemel vliegen. De klok geeft voor beiden twintig seconden aan. Maar als de percepts van de een dunner zijn dan die van de ander, passen er meer percepts in dezelfde vlucht en duurt die voor hem langer. Wie van de twee heeft gelijk?\nHet artikel gaat verder waar het vorige ophield. Het zet percepts op de plaats van de tijd in de Lorentztransformatie en vraagt wat er dan overblijft van het verschil tussen waarnemers. Een tegenhanger van de tweelingparadox ontstaat daarbij niet.\nDe film One Raven, Two Observers staat in het artikel zelf. De simulatie bevat geen gegevens van mensen; zij laat zien dat de hypothesen samengaan en bewijst ze niet.\nLees het artikel en bekijk de film"
+    "text": "Zet vier filosofen aan een tafel en vraag hun wat een ervaring is. Elk van hen ziet wat de anderen missen, en toch is de verklaringskloof aan het eind van de avond nog even groot. Dit artikel laat zien dat hun posities één vorm gemeen hebben: een verhouding tussen vier termen is gelezen als een gelijkheid.\nOp een kubus is te zien hoever theorieën daarin gaan. Van de 200 geplaatste theorieën liggen er 150 op het achtervlak en geen enkele op het voorvlak. Wat ertussen ontbreekt, is een overgang, en een overgang kan alleen als proces worden beschreven. Een klein model van gekoppelde ritmes laat zien dat zo’n proces mogelijk is. De Resonance Theory of Consciousness zegt wat dat met ervaring te maken heeft, en wat haar zou weerleggen.\nBovenaan staat een kubus die je kunt draaien, verderop een simulatie die in de pagina loopt. De simulatie bevat geen gegevens van mensen, en de theorieën zijn door de auteur geplaatst.\nLees het artikel"
   },
   {
     "objectID": "posts/2026-12-27-flow-of-percepts/index.html",

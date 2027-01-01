@@ -1,0 +1,29 @@
+---
+title: "From the Analogy Cube to the Dynamics of Percepts"
+description: >
+  Why a theory of consciousness needs a process.
+date: 2027-01-01
+categories: [RTC, philosophy]
+image: ../../../assets/analogy-cube.jpg
+image-alt: "A cube with a blue front face and a red back face; most of 200 dots lie at the back."
+toc: false
+code-tools: false
+---
+
+[![](../../../assets/analogy-cube.jpg){fig-alt="A cube with a blue front face and a red back face; most of 200 dots lie at the back."}](/analogy-cube/index.html){target="_self"}
+
+Put four philosophers at one table and ask them what an experience is. Each can see what the
+others lack, and at the end of the evening the explanatory gap is as wide as it was. This
+article shows that their positions have one form in common: a proportion between four terms
+has been read as an identity.
+
+A cube shows how far theories have gone in this. Of the 200 theories placed on it, 150 lie on the
+back face and none on the front. What is missing in between is a passage, and a passage can
+be described only as a process. A small model of coupled rhythms shows that such a process is
+possible. The Resonance Theory of Consciousness says what this has to do with experience, and
+what would refute it.
+
+At the top there is a cube you can turn, and further down a simulation that runs in the page.
+The simulation contains no human data, and the theories were placed by the author.
+
+[Read the article](/analogy-cube/index.html){.btn .btn-primary target="_self"}

@@ -1,0 +1,29 @@
+---
+title: "Van de analogiekubus naar de dynamiek van percepts"
+description: >
+  Waarom een theorie van bewustzijn een proces nodig heeft. Artikel in het Engels.
+date: 2027-01-01
+categories: [RTC, filosofie]
+image: ../../assets/analogy-cube.jpg
+image-alt: "Een kubus met een blauw voorvlak en een rood achtervlak; de meeste van 200 stippen liggen achteraan."
+toc: false
+code-tools: false
+---
+
+[![](../../assets/analogy-cube.jpg){fig-alt="Een kubus met een blauw voorvlak en een rood achtervlak; de meeste van 200 stippen liggen achteraan."}](/analogy-cube/index.html){target="_self"}
+
+Zet vier filosofen aan een tafel en vraag hun wat een ervaring is. Elk van hen ziet wat de
+anderen missen, en toch is de verklaringskloof aan het eind van de avond nog even groot.
+Dit artikel laat zien dat hun posities één vorm gemeen hebben: een verhouding tussen vier
+termen is gelezen als een gelijkheid.
+
+Op een kubus is te zien hoever theorieën daarin gaan. Van de 200 geplaatste theorieën liggen er 150
+op het achtervlak en geen enkele op het voorvlak. Wat ertussen ontbreekt, is een overgang,
+en een overgang kan alleen als proces worden beschreven. Een klein model van gekoppelde
+ritmes laat zien dat zo'n proces mogelijk is. De Resonance Theory of Consciousness zegt
+wat dat met ervaring te maken heeft, en wat haar zou weerleggen.
+
+Bovenaan staat een kubus die je kunt draaien, verderop een simulatie die in de pagina loopt.
+De simulatie bevat geen gegevens van mensen, en de theorieën zijn door de auteur geplaatst.
+
+[Lees het artikel](/analogy-cube/index.html){.btn .btn-primary target="_self"}

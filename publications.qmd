@@ -12,6 +12,7 @@ De handleiding en de suite werken offline zonder installatie.
 
 | Formaat | Titel | Inhoud | |
 |---|---|---|---|
+| Webartikel | From the Analogy Cube to the Dynamics of Percepts | Waarom een theorie van bewustzijn een proces nodig heeft, met een draaibare kubus en een simulatie die in de pagina loopt. Engels. | [Lezen](/analogy-cube/index.html){target="_self"} |
 | Webartikel | A Change of Grain, Not a Loss of World | Vertraagde tijd als verandering van korrel, onderscheiden van hallucinatie. Engels. | [Lezen](/change-of-grain/index.html){target="_self"} |
 | Webartikel | From the Thickness of Percepts to the Relativity of Duration | Twee waarnemers, één raaf en de Lorentztransformatie, met de interactieve film One Raven, Two Observers. Engels. | [Lezen](/two-observers/index.html){target="_self"} |
 | Webartikel | From the Flow of Percepts to the Resonating Self | Hoe een verleden kan antwoorden zonder dat het ergens bewaard ligt: geheugen, woord en droom, met de interactieve film The Raven Remembered. Engels. | [Lezen](/raven-remembered/index.html){target="_self"} |
