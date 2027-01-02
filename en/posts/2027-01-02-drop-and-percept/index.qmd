@@ -1,0 +1,28 @@
+---
+title: "From the Drop to the Percept"
+description: >
+  What a model in clock time can predict and what it leaves out.
+date: 2027-01-02
+categories: [RTC, philosophy]
+image: ../../../assets/drop-and-percept.jpg
+image-alt: "On the left an infusion with a swelling drop, on the right rhythms on a circle falling into step."
+toc: false
+code-tools: false
+---
+
+[![](../../../assets/drop-and-percept.jpg){fig-alt="On the left an infusion with a swelling drop, on the right rhythms on a circle falling into step."}](/drop-and-percept/index.html){target="_self"}
+
+A nurse looks at the drip, looks at the clock, and says that the bag will be empty at four. At
+four it is empty. Her calculation contains no drops, and it did not need them. One can know
+exactly where something will be and not know what it is.
+
+This article asks what that means for the study of consciousness. A percept forms as a drop
+does: it swells, reaches a limit, and lets go. Divide such a process into ever smaller pieces of
+clock time, and the flow through the pump stays the same, while of the drop and the percept
+there is soon nothing to be found. The prediction still holds. About the nature of what changes
+it says nothing.
+
+At the top there is a film of four minutes, and further down two models that run in the page.
+The simulations contain no human data.
+
+[Read the article](/drop-and-percept/index.html){.btn .btn-primary target="_self"}

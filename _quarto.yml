@@ -7,6 +7,7 @@ project:
     - "flow-of-percepts/**"   # webartikel met de film The Flight of the Raven
     - "raven-remembered/**"   # webartikel met de film The Raven Remembered
     - "two-observers/**"   # webartikel met de film One Raven, Two Observers
+    - "drop-and-percept/**"   # webartikel over de druppel, het percept en de kloktijd
     - "analogy-cube/**"   # webartikel over de analogiekubus en de dynamiek van percepts
     - "change-of-grain/**"   # webartikel over tijdsdistortie en hallucinatie
     - "assets/**"       # ook bestanden die alleen vanuit brand.css (url()) worden aangeroepen

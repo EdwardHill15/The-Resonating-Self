@@ -13,6 +13,7 @@ The manual and the suite work offline without installation.
 
 | Format | Title | Contents | |
 |---|---|---|---|
+| Web article | From the Drop to the Percept | What a model in clock time can predict and what it leaves out, with a film and two models that run in the page. | [Read](/drop-and-percept/index.html){target="_self"} |
 | Web article | From the Analogy Cube to the Dynamics of Percepts | Why a theory of consciousness needs a process, with a cube you can turn and a simulation that runs in the page. | [Read](/analogy-cube/index.html){target="_self"} |
 | Web article | A Change of Grain, Not a Loss of World | Slowed time as a change of grain, distinguished from hallucination. | [Read](/change-of-grain/index.html){target="_self"} |
 | Web article | From the Thickness of Percepts to the Relativity of Duration | Two observers, one raven, and the Lorentz transformation, with the interactive film One Raven, Two Observers. | [Read](/two-observers/index.html){target="_self"} |
