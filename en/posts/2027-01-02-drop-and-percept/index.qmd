@@ -22,7 +22,8 @@ clock time, and the flow through the pump stays the same, while of the drop and 
 there is soon nothing to be found. The prediction still holds. About the nature of what changes
 it says nothing.
 
-At the top there is a film of four minutes, and further down two models that run in the page.
+At the top there is a film of four minutes with a spoken text, and further down two models that run
+in the page. The voice is computer-generated.
 The simulations contain no human data.
 
 [Read the article](/drop-and-percept/index.html){.btn .btn-primary target="_self"}
